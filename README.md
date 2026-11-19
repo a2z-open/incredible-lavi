@@ -2,7 +2,7 @@
 
 An Agent Skill for building ambitious, reference-driven products across websites, apps, games, 3D and other media. The workflow challenges scope on the first usable build, compares two treatments of an important choice and checks what a new user can accomplish.
 
-[Browse the live before-and-after examples](https://a2z-open.github.io/incredible-lavi/) · [Download the skill](docs/assets/incredible-lavi.zip) · [Read the skill](SKILL.md)
+[Browse the live before-and-after examples](https://a2z-open.github.io/incredible-lavi-examples/) · [Download the skill](docs/assets/incredible-lavi.zip) · [Read the skill](SKILL.md)
 
 ## Examples
 
