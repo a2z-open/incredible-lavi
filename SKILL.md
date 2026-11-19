@@ -1,51 +1,35 @@
 ---
 name: incredible-lavi
-description: Design detailed websites, apps, visual work, interactive demos, and original playable games. Use for substantial design builds, high-fidelity 3D, or matching and combining design references.
+description: Design, build, and improve ambitious products and artifacts, including sites, apps, games, 3D, visual identity, presentations, and documents. Use for substantial creative work, high-fidelity reference matching, or a result that feels shallow or unfinished.
 ---
 
 # Incredible Lavi
 
-## Set the quality target
+## Research and plan before building
 
-Find the feature the user will judge in use. Define what has to look convincing up close, what has to respond, and which view or interaction will prove it. When building 3D for a game, website, or app, default to photographic fidelity and physically believable motion. Preserve a requested stylized direction and fit the implementation to the target device.
+Read the user's intent and constraints, then identify what the audience will actually do with the result. Make a plan before implementation. For substantial work, complete the [shared plan](references/planning.md) and use the [scope and detail guide](references/detail.md) to define what finished looks like. Record the quality expected and how to check every material outcome, including the opening, later use, and the hardest meaningful case. A bounded change needs a short plan.
 
-When the user names a demanding quality reference, inspect an ordinary frame or interaction from it before settling on the direction. For an existing build, capture the current result through its normal entry point. Identify the largest gaps in concrete terms, then choose changes that will show up in the same view or action when replayed. For a realistic game, put the investment into the playable world, viewmodel, and encounter feel first.
+A short brief can name a deep benchmark. Research the relevant version, actual use, and what people value before choosing scope. Collect useful public or supplied visual evidence and turn it into specific design decisions. Follow the [reference research guide](references/reference-matching.md) for source selection and matching. Research and critique can run in parallel. Finish the shared plan before any implementation or implementation assignments. Preserve the user's constraints and permissions. An explicit quick demo has a smaller finish line.
 
-Read only the guidance the task needs.
+## Make the design specific
 
-- For any substantial design, use the [scope and detail guide](references/detail.md) to define and verify the full experience.
-- Playable game work uses the [game development guide](references/game-development.md).
-- Detailed 3D in a game, website, or app uses the [realistic 3D guide](references/realistic-3d.md).
-- To match or combine screenshots, websites, components, or effects, use the [reference matching guide](references/reference-matching.md). Use REA MCP to inspect live browser references when needed.
+Lead with the task, scene, or content. Give headings the weight their job requires. Keep useful titles, labels, facts, and instructions. Cut redundant promotion and UI copy. For substantial visual work, find references using the research guide and inspect relevant live states with REA when available. Adapt useful qualities into one design. When shaping the visual identity, hide the title and ask what the design still reveals about its subject. Revise interchangeable assets, layout, or behavior where that test exposes a problem.
 
-## Lead with the work
+Read only the guides that change the work.
 
-Identify what the visitor or player needs to do. Lead with the useful interface, playable scene, or interactive object. Keep meaningful titles as part of that surface, such as a game's title screen or a tool's document title. Skip the extra introduction or promotional headline above a standalone game, tool, or demo. Keep semantic headings and accessible names where useful.
+- Use the [typography guide](references/typography.md) when choosing or improving type.
+- Use the [game guide](references/game-development.md) for playable work. Its [FPS guide](references/fps-production.md) addresses substantial shooter design.
+- Use the [3D guide](references/realistic-3d.md) to make viewed surfaces, motion, and physical details convincing at the target device and scale. Honor the chosen art direction.
+- For substantial independent parts, use the [design team guide](references/design-team.md). Give implementation specialists the shared plan, relevant evidence, and a tailored assignment. Keep the first-use reviewer unbriefed.
 
-For a launch page or publication, give the main headline the visual weight the story needs. A full site should lead from the first view into meaningful detail and action. Build the destinations it promises. Honor the scope of an explicitly single-page brief. Preserve approved branding and existing flows.
+## Build past the first convincing slice
 
-## Find the visual idea
+For substantial work, [review the first working slice](references/detail.md#review-the-first-working-slice) before repeating its design across the project. Compare two treatments of the open choice that most affects the audience. Observe someone unfamiliar with the work attempt a real task unaided. Then challenge the scope against the original request and benchmark. Update the plan, fix what failed, and build the remaining material outcomes. Give later parts and difficult states their own useful content, behavior, or decisions. A larger-than-life signature should make an important part of the experience more revealing, memorable, or capable. Carry the same craft into the ordinary parts people spend time using.
 
-When the visual direction is open, compare small rendered studies of the same content or scene. Change a consequential choice such as hierarchy, composition, or lighting. For targeted work, the current view can be one study. For a reference-matching task, use the agreed reference as the baseline.
+Be decisive about consequential gaps. If a path repeats the same mechanic, presents indistinguishable choices, relies on placeholders, or leaves the intended action unfinished, correct the underlying design. Use the user's requested effort, model, and agent limits when the host exposes them. Let the remaining work determine the number of passes. Spend effort on the artifact and its verification.
 
-Make the main action or evidence easy to pick out. Group related things with alignment and space. Give decoration a purpose. Use the [typography guide](references/typography.md) when choosing or refining type.
+## No early handoff
 
-## Build the whole experience
+For each material outcome, check both **coverage** and **craft**. Use the actual build, render, export, or delivered file at the intended size or device. A successful execution check establishes function. Inspect what the user can see, understand, decide, or achieve for the quality check. A passing compile, demo path, or attractive opening leaves the other outcomes unchecked.
 
-For a substantial design, define breadth and depth before polishing. Identify what people should be able to reach, do, compare, or inspect from start to finish. Give each part a distinct purpose, useful detail, and a clear connection to the rest. Carry the same level of care from the opening through secondary screens, later scenes, and close-up views.
-
-Use the first convincing section to resolve risky choices and then build the rest of the requested experience. When the brief leaves room, choose a coherent direction and add the detail that makes the subject feel real and specific. Honor the size and format of a tightly scoped request.
-
-## Keep copy short
-
-Start with the controls, labels, and facts people need. Cut badges, slogans, and headings that repeat what the screen already shows. Put deeper instructions, specifications, and evidence where visitors look for them. Use direct labels for actions.
-
-## Finish the requested result
-
-Build and run the result from its normal entry point. Follow the main path and a relevant path beyond it. Inspect the result at the actual viewing size, operate the controls, and open the deeper content. Fix the largest visible and functional gaps and rerun the affected path. For a full site, verify linked destinations and state carried through refresh. For a game, play through the requested loop and its applicable outcomes.
-
-If the task addresses a rejected result, recapture the moment that failed and compare it with the earlier run. Report what the new evidence supports. Treat a polished prototype as a prototype when broader content or quality remains unfinished.
-
-Test the dimensions the user actually cares about. Prove breadth by reaching the promised content, workflows, areas, or views. Prove depth by using the details and observing their effects at the intended size. Inspect secondary parts with the same care as the most polished one. Keep working when a material part of the requested design is missing, generic, or unverified.
-
-Make reversible design and implementation decisions within the brief. A plan, static preview, or passing compile covers only its own stage. Before reporting completion, compare what shipped with each requested feature and finish any remaining work you can resolve. If a concrete blocker remains, finish independent work and name the part you could not exercise. Keep progress and the final reply brief.
+Review the integrated result against the acceptance notes. On substantial work, have a fresh reviewer exercise the weakest substantial area when delegation is available and allowed, or do a separate review yourself. Put design and functional failures back into the work. Fix the highest-impact gaps, rerun the affected cases, and continue while a material in-scope gap remains resolvable. If an actual time limit, missing capability, or dependency blocks further work, leave the affected outcome open, finish independent work, and state the missing result or evidence. Report actual scope and results briefly.

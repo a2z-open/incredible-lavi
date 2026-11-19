@@ -1,10 +1,14 @@
 # Typography
 
-## Shortlist by role
+## Set the hierarchy
 
-Default to one clean, modern sans-serif family for new headlines and interface text. Reserve serif for a requested or approved brand direction. Keep Georgia, Times, Iowan Old Style, Palatino, and Newsreader out of the default headline choices.
+Start with the real title, explanation, controls, and data. Name the roles the design needs, such as screen title, section title, body, label, and value. Give each role a repeatable family, size, weight, line height, and tracking. Use weight and spacing to distinguish related roles. Keep menus, settings, dense views, and HUDs predictable. Let display type change size with the composition when the project calls for it. Keep the reading line comfortable for the language and width.
 
-Set headlines in upright type with a consistent color. Choose a size and width that keep phrases together, especially on phones. Skip the oversized bookish look, decorative colored italic lines, and forced word-by-word stacks shown in the Oriel examples.
+Default to one modern sans family for new headlines and interface text. Keep an established brand or platform face when it fits. Add a second family only for a distinct job. Use upright, single-color headline type by default. Avoid oversized bookish serifs, colored italic accent lines, and forced word stacks like the rejected Oriel treatments. An approved brand or a requested art direction can call for a different treatment.
+
+## Choose on real content
+
+Set the same title, body text, control, and longest plausible label or value in two candidates. Start with the narrow view, then compare at the wider target size. Pick on the strength of the actual shapes, legibility, rhythm, and hierarchy. When typography can carry the signature, give it one job grounded in the subject. A camera catalog might give focal lengths a distinct width and weight beside the images and use the same treatment in specifications.
 
 | Role | Faces to try |
 | --- | --- |
@@ -12,9 +16,12 @@ Set headlines in upright type with a consistent color. Choose a size and width t
 | Dense product interfaces | [Stack Sans Text](https://stackoverflow.design/brand/typography) for compact rows and clear labels. Compare it with the platform face. |
 | Product and brand with one family | [Mona Sans 2](https://github.com/github/mona-sans/releases) for different widths and optical sizes within the same typographic voice. |
 | Bold, clean headlines | [Zalando Sans Expanded](https://github.com/zalando/sans) for short wide headlines. Try standard width in supporting text. |
+| Interface text across scripts | [Onest](https://github.com/google/fonts/blob/main/ofl/onest/METADATA.pb) for Latin, Cyrillic, and Vietnamese text. Check the project's actual strings. |
 
-## Pick and check
+## Fit, load, and verify
 
-Set two candidates on the same real title, body line, action, and longest relevant label or value. Check the phone wrap first. Compare open letterforms at small sizes, clear numerals, where the eye goes first, and the rhythm of the actual lines. Choose the treatment that best serves those roles. Preserve the brand or platform face if it wins.
+- Tune line height and measure against real paragraphs. Balance short web headings when it improves phrase breaks. Use tabular numerals where values must align, and keep numbers with their units where space allows. Check optical alignment beside icons and graphics.
+- Load only licensed styles, weights, and scripts actually in use. Verify the face and weights rendered at runtime, and avoid synthetic styles where the design relies on a real weight or italic. Use a metric-compatible fallback and keep text visible while fonts load.
+- Inspect a representative dense state and a prominent title or product detail at narrow and wide sizes. Test enlarged text or native scaling, long or translated content, and a failed font load when applicable. Fix clipping, collisions, weak contrast, and major layout shifts. Judge hierarchy from the rendered screen before checking automated results.
 
-Verify the rendered face, weights, supported glyphs, and fallback when a web font fails. Load only the licensed styles and scripts in use. Check contrast, enlarged text, and reflow. Align tabular digits where people compare prices, times, or other values.
+Sources — [Impeccable Typeset](https://github.com/pbakaus/impeccable/blob/main/skill/reference/typeset.md), [Hallmark Fonts](https://github.com/Nutlope/hallmark/blob/main/skills/hallmark/references/fonts.md), [Anthropic Frontend Design](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md), [Vercel Web Interface Guidelines](https://vercel.com/design/guidelines).
