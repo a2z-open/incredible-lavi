@@ -18,6 +18,23 @@ Set the same title, body text, control, and longest plausible label or value in 
 | Bold, clean headlines | [Zalando Sans Expanded](https://github.com/zalando/sans) for short wide headlines. Try standard width in supporting text. |
 | Interface text across scripts | [Onest](https://github.com/google/fonts/blob/main/ofl/onest/METADATA.pb) for Latin, Cyrillic, and Vietnamese text. Check the project's actual strings. |
 
+## Check spacing in the rendered page
+
+For a new identity or a screen described as dated, check the computed tracking at desktop and phone sizes. Start bold titles near normal tracking and tune the actual words. Treat display tracking tighter than −0.04 em as a repair item for this user. Open it toward zero and look at the gaps between letters again. A measured match to an approved identity can justify an exception. Check adjacent controls and swatch labels at the longest title width.
+
+For a browser surface, evaluate this on the displayed page, including inside the relevant preview frame. It returns visible headings and controls outside that range.
+
+```js
+Array.from(document.querySelectorAll('h1, h2, h3, [role="heading"], button, [role="button"]'))
+  .filter(el => el.getBoundingClientRect().width > 0)
+  .map(el => {
+    const style = getComputedStyle(el);
+    const em = (parseFloat(style.letterSpacing) || 0) / parseFloat(style.fontSize);
+    return { text: el.textContent.trim().slice(0, 48), em };
+  })
+  .filter(item => item.em < -0.041)
+```
+
 ## Fit, load, and verify
 
 - Tune line height and measure against real paragraphs. Balance short web headings when it improves phrase breaks. Use tabular numerals where values must align, and keep numbers with their units where space allows. Check optical alignment beside icons and graphics.
