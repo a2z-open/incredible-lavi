@@ -8,7 +8,7 @@ Default to one modern sans family for new headlines and interface text. Keep an 
 
 ## Choose on real content
 
-Set the same title, body text, control, and longest plausible label or value in two candidates. Start with the narrow view, then compare at the wider target size. Pick on the strength of the actual shapes, legibility, rhythm, and hierarchy. When typography can carry the signature, give it one job grounded in the subject. A camera catalog might give focal lengths a distinct width and weight beside the images and use the same treatment in specifications.
+Set the same title, body text, control, and longest plausible label or value in two candidates. Start with the narrow view, then compare at the wider target size. Inspect at the delivered sizes. Begin with the face’s native spacing. Adjust tracking optically on the actual words, particularly at the weight used in buttons and titles. Check for colliding letters, muddy counters, awkward line breaks and labels too small to scan. Keep the face whose roles read clearly together. When typography can carry the signature, give it one job grounded in the subject. A camera catalog might give focal lengths a distinct width and weight beside the images and use the same treatment in specifications.
 
 | Role | Faces to try |
 | --- | --- |

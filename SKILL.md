@@ -1,6 +1,6 @@
 ---
 name: incredible-lavi
-description: Design, build, and improve ambitious products and artifacts, including sites, apps, games, 3D, visual identity, presentations, and documents. Use for substantial creative work, high-fidelity reference matching, or a result that feels shallow or unfinished.
+description: Design, build, and improve ambitious products and artifacts, including sites, apps, games, 3D, visual identity, presentations, and documents. Use for substantial creative work, high-fidelity reference matching, or websites and interfaces that feel generic, dated, overly dark, or unfinished.
 ---
 
 # Incredible Lavi
@@ -12,6 +12,8 @@ Read the user's intent and constraints, then identify what the audience will act
 A short brief can name a deep benchmark. Research the relevant version, actual use, and what people value before choosing scope. Collect useful public or supplied visual evidence and turn it into specific design decisions. Follow the [reference research guide](references/reference-matching.md) for source selection and matching. Research and critique can run in parallel. Finish the shared plan before any implementation or implementation assignments. Preserve the user's constraints and permissions. An explicit quick demo has a smaller finish line.
 
 ## Make the design specific
+
+For new or redesigned websites, apps and game interfaces, use the [screen art direction guide](references/web-art-direction.md) before choosing a theme or laying out components. Start open briefs in light or subject-led color with modern, legible upright type. Use vintage display lettering and ornamental frames when the brief calls for them. Ground a dark treatment in a requested reference, a chosen user theme, or an actual viewing need. When the complaint is aesthetic, compare compositions on real content and inspect the phone and desktop renders before accepting the direction.
 
 Lead with the task, scene, or content. Give headings the weight their job requires. Keep useful titles, labels, facts, and instructions. Cut redundant promotion and UI copy. For substantial visual work, find references using the research guide and inspect relevant live states with REA when available. Adapt useful qualities into one design. When shaping the visual identity, hide the title and ask what the design still reveals about its subject. Revise interchangeable assets, layout, or behavior where that test exposes a problem.
 
