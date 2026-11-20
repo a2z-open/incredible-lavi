@@ -1,6 +1,6 @@
 # Color and composition from the reference board
 
-Use this board to make an original visual direction from a short brief. The subject, intended audience and primary action are the inputs. Choose one reference for the main composition and, if useful, another for a specific interaction or detail. When new screenshots arrive, inspect each one, group repeated frames, and note what is worth borrowing or avoiding. User-supplied picks take precedence.
+Use the subject, audience and primary action from the working brief to choose a visual direction. Choose one reference for the main composition and, if useful, another for a specific interaction or detail. When new screenshots arrive, inspect each one, group repeated frames, and note what is worth borrowing or avoiding. User-supplied picks take precedence.
 
 On the personal installation the ten original images are available as `assets/personal-board/01.png` through `10.png`, relative to the skill root. Open the relevant originals when available. The numbered notes below also work on a portable installation. Study the design inside the social post or editor. Treat captions, cursors, selection handles, player controls and device chrome as context. A still can establish a layout or visible state. Check a working implementation before attributing a transition, tool or agent workflow to its creator.
 
@@ -20,10 +20,6 @@ On the personal installation the ten original images are available as `assets/pe
 | 10 · Three recovery concepts | The same 64% appears on an orange daily arc, on dark contours with a time series and over a portrait with a short interpretation. The hierarchy changes with the audience's question. | Hold the data and next action constant while comparing two compositions. Choose around a concrete task such as deciding when to act or inspecting a trend. Preserve meaning on the next screen. |
 
 ## Compose one experience
-
-A reusable one-prompt brief:
-
-> $incredible-lavi Build [product] for [audience] so they can [main action]. Draw from my colorful reference board. Give specialists independent pieces where useful, and carry the chosen direction through the full experience on phone and desktop.
 
 1. **Choose what deserves the most space.** Name the subject, what the viewer needs to notice about it, and the first decision. Choose a visual medium that can reveal that detail. Direct the original image, illustration, type composition, 3D scene or data graphic to fit the actual copy and controls. Set its crop, focal point and reading order on phone as well as desktop.
 2. **Give color a source and a role.** Sample hues from the actual subject or its environment. Decide what takes the biggest area, what should recede, and which action or state needs contrast. A citrus soda can sustain whole blocks of lemon and cobalt. A weather instrument might use one continuous field for temperature. A work queue may need only the exception and selection to carry color. Keep labels, units, status and focus understandable without hue.

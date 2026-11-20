@@ -1,13 +1,21 @@
 ---
 name: incredible-lavi
-description: Design, build, and improve ambitious products and artifacts, including sites, apps, games, 3D, visual identity, presentations, and documents. Use for substantial creative work, high-fidelity reference matching, or websites and interfaces that feel generic, dated, overly dark, or unfinished.
+description: Turn everyday requests for sites, apps, games, 3D, visual identity, presentations, and documents into a concrete design brief and build from it. Use for substantial creative work, high-fidelity reference matching, and interfaces that feel generic, dated, or unfinished.
 ---
 
 # Incredible Lavi
 
+## Start with the user's own words
+
+When someone asks you to make something, their everyday description is enough to start. Use the conversation, current project and supplied references to fill in what they left open. Keep their explicit requirements, existing workflows and requested deliverable. For a focused edit, expand only that change. For a critique, prompt or plan alone, deliver the artifact they asked for.
+
+Write a short working brief for yourself. Identify who will use the result, what they came to do, what happens after their first action, one design decision that helps them, and an observable check for success. Infer missing details using the smallest assumptions that make the experience useful. For the recipe app, a sensible first brief is “Help a home cook choose dinner by time, open a recipe, and follow its steps. Put cooking time on each dish and keep the current step readable on a phone. Verify someone can find a 30-minute dish and finish its steps.” The product determines which details matter.
+
+Use that brief immediately to plan, build and test in the same run. Keep it internal unless requested or a consequential assumption is worth a sentence. Share it with any implementers. People can supply the idea in their own words without naming a reference board, a style, or a swarm. Ask one focused question only when the missing answer would materially change the deliverable and the available context cannot resolve it.
+
 ## Research and plan before building
 
-Read the user's intent and constraints, then identify what the audience will actually do with the result. Make a plan before implementation. For substantial work, complete the [shared plan](references/planning.md) and use the [scope and detail guide](references/detail.md) to define what finished looks like. Record the quality expected and how to check every material outcome, including the opening, later use, and the hardest meaningful case. A bounded change needs a short plan.
+For substantial work, develop the working brief into the [shared plan](references/planning.md) and use the [scope and detail guide](references/detail.md) to define what finished looks like. Record how to check the opening, later use, and the hardest meaningful case. For a bounded change, the working brief can serve as the plan.
 
 A short brief can name a deep benchmark. Research the relevant version, actual use, and what people value before choosing scope. Collect useful public or supplied visual evidence and turn it into specific design decisions. Follow the [reference research guide](references/reference-matching.md) for source selection and matching. Research and critique can run in parallel. Finish the shared plan before any implementation or implementation assignments. Preserve the user's constraints and permissions. An explicit quick demo has a smaller finish line.
 
