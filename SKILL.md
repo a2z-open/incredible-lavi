@@ -13,7 +13,7 @@ A short brief can name a deep benchmark. Research the relevant version, actual u
 
 ## Make the design specific
 
-For new or redesigned websites, apps and game interfaces, use the [screen art direction guide](references/web-art-direction.md) before choosing a theme or laying out components. Start open briefs in light or subject-led color with modern, legible upright type. Use vintage display lettering and ornamental frames when the brief calls for them. Ground a dark treatment in a requested reference, a chosen user theme, or an actual viewing need. When the complaint is aesthetic, compare compositions on real content and inspect the phone and desktop renders before accepting the direction.
+For new or redesigned websites, apps and game interfaces, use the [screen art direction guide](references/web-art-direction.md) before choosing a theme or laying out components. For a fresh visual identity, a colorful brief, or a collection of screenshots, use the [visual reference board](references/visual-board.md) even when the prompt is only one sentence. Draw color, type and composition from the subject. Compare actual phone and desktop renders. A supplied brand, a requested match or a small edit takes priority.
 
 Lead with the task, scene, or content. Give headings the weight their job requires. Keep useful titles, labels, facts, and instructions. Cut redundant promotion and UI copy. For substantial visual work, find references using the research guide and inspect relevant live states with REA when available. Adapt useful qualities into one design. When shaping the visual identity, hide the title and ask what the design still reveals about its subject. Revise interchangeable assets, layout, or behavior where that test exposes a problem.
 

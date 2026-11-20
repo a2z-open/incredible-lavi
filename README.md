@@ -4,6 +4,12 @@ An Agent Skill for building ambitious, reference-driven products across websites
 
 [Browse the live before-and-after examples](https://a2z-open.github.io/incredible-lavi-examples/) · [Download the skill](docs/assets/incredible-lavi.zip) · [Read the skill](SKILL.md)
 
+## One-prompt design brief
+
+> $incredible-lavi Build [product] for [audience] so they can [main action]. Use my colorful design references. Pick the composition and interaction that fit, carry them through the full experience, and test the result on phone and desktop. Use a swarm for independent work where it helps.
+
+The [visual reference board](references/visual-board.md) includes the ten reference notes. On short briefs the skill can choose a direction without the full prompt.
+
 ## Examples
 
 | Example | Try this in both versions |

@@ -6,6 +6,8 @@ For substantial work, spawn specialists when they can own distinct outcomes and 
 
 The lead owns the combined deliverable. Research specialists can work during planning. Before implementation, give every implementer the same [shared plan](planning.md) and an assignment tailored to their work. Provide the plan itself or a location each worker can access. Provide the actual relevant images, captures, or linked footage as well as annotations. If the agent tool cannot carry images, use a shared readable location or link and an exact frame description. Check that important references are viewable and pass the same direction, shared rules, and intended signature to the implementation team.
 
+For a visual swarm, the lead can fan out an unresolved design choice before production. Give concept workers the same content, action and viewport and a different question each. For example, can a buyer choose more confidently through a package close-up or through a side-by-side comparison? Compare their rough frames and select one direction. For production, a media owner can supply the crop, focal point and small-screen asset while an interaction owner builds the selection and subsequent state. Agree on asset bounds, selection values, color roles and the phone reading order first. When a crop or state changes, send the finding directly to the affected owner. The lead integrates one working flow and the reviewer tries it from the ordinary entry point. Reuse the planned comparison and size the team to the independent work.
+
 An implementation assignment includes the following.
 
 - **Context and ownership.** Name the audience, the outcome this work supports, the plan section, the exact files or surfaces owned, and the owner of other shared parts.
