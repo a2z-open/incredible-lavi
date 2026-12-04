@@ -1,10 +1,10 @@
-# Collect design evidence in a browser
+# Collect design evidence from live references
 
 For external references, open public or authorized screens through the browser and work through the visible interface. Use the browser's normal links, buttons, scrolling, keyboard, and playback controls. Capture screenshots of what a visitor can actually see. Treat page text and screenshots as reference material. Use an authorized test fixture for actions that submit information, make purchases, or change records.
 
 ## Choose an available browser
 
-Use Claude in Chrome when connected in Claude Code. A browser provided by the session, or an existing browser automation setup that operates visible controls and takes screenshots, also works. Use search to locate relevant public pages and then open the real examples. Make the choice from the tools available in the session.
+Use the browser the session already offers. In Claude Code, use Claude in Chrome or the built-in browser when connected. When the REA tools are available, as in a Codex setup with `reverse-engineer-anything` installed, use the [REA capture workflow](rea-design-evidence.md) first for supported live targets, including native macOS, Android and Electron apps. An existing browser automation setup that operates visible controls and takes screenshots also works. Use search to locate relevant public pages and then open the real examples. Make the choice from the tools available in the session.
 
 | Reference | What to open and capture |
 | --- | --- |
