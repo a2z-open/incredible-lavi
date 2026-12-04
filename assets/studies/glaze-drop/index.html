@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  /><title>Glaze Drop · Kiln Club</title
+  ><link rel="stylesheet" href="style.css" />
+  <body>
+    <header>
+      <div class="brand"><i>✣</i> Kiln Club</div>
+      <span>THE POCKET ARCADE</span
+      ><button id="sound" aria-pressed="false">♫ &nbsp; Sound off</button>
+    </header>
+    <main>
+      <section class="heading">
+        <div>
+          <h1>Glaze Drop<span>.</span></h1>
+          <p>Time your drop. Fill the five-tile shelf.</p>
+        </div>
+        <div class="sample" aria-hidden="true"></div>
+      </section>
+      <section class="cabinet" aria-label="Pottery shelf game">
+        <div class="frieze" aria-hidden="true"></div>
+        <div class="hud">
+          <div><b>THE SHELF</b><span id="count">0 / 5 tiles</span></div>
+          <div id="progress" aria-label="Shelf progress"></div>
+        </div>
+        <div class="field">
+          <div class="toprule"></div>
+          <div class="lane"></div>
+          <div id="guide"></div>
+          <div class="track"><div id="piece" class="piece"></div></div>
+          <div id="last-landing" hidden aria-hidden="true"><span>×</span></div>
+          <div id="slots"></div>
+          <div class="wood"></div>
+          <div class="indices"></div>
+        </div>
+        <div class="action">
+          <div class="status" role="status">
+            <b id="headline">Aim for slot 03</b
+            ><small id="detail"
+              >Drop when the tile lines up with the marked slot.</small
+            >
+          </div>
+          <button id="drop">↓ &nbsp; Drop tile <kbd>SPACE</kbd></button>
+        </div>
+      </section>
+      <footer>
+        <div class="speed">
+          <span>Speed</span
+          ><button id="standard" aria-pressed="true">Standard</button
+          ><button id="practice" aria-pressed="false">Practice</button>
+        </div>
+        <span class="seal">✣ &nbsp; KILN CLUB ARCADE</span>
+      </footer>
+    </main>
+    <script src="game.js"></script>
+  </body>
+</html>

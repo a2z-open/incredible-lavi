@@ -1,14 +1,32 @@
-# Reference research, matching, and REA
+# Reference research and feature coverage
 
-## Find the references
+## Visit comparable products
 
-For a substantial design, start with the user's screenshots, links, and approved project direction. Fill the gaps with distinct examples. Look in the same category for how a strong product handles the user's main task. When a visual or interaction question remains open, look in an adjacent category for a useful idea, such as lighting, pacing, inspection, or how it presents a difficult choice. Search with the exact decision or interaction in mind. Open the actual example, go beyond its first view, and stop when you have enough evidence to choose. Honor a brief that limits sources.
+Start with the user's links, builds, screenshots, and approved direction. For a site, app, or game covered by the [research requirement](../SKILL.md#research-and-plan-before-building), inspect at least two distinct relevant examples. Count a named benchmark as one and find a comparable peer. Prioritize the same audience, main task, platform, or gameplay loop. Use adjacent examples when they answer a specific design question or direct peers are scarce. When the user sets an exact visual target, secondary references can inform unresolved decisions within that target. Honor an explicit source limit.
 
-For a named benchmark, pin the edition or version and the intended experience. Start with official product material, manuals, release notes, or developer demonstrations for supported features and mechanics. Look at actual use for behavior and presentation. Read a small, varied sample of firsthand reviews and public feedback where it exists for the relevant version or audience. Record repeated praise, recurring friction, and consequential disagreements. Attribute impressions to their sources and use what you see to corroborate them. Cover every material part of the selected experience before drawing conclusions.
+Open the site, browser app, or playable browser game and use its normal navigation from entry to an observable outcome. This includes user-supplied builds that run in a browser. Explore later, repeat, and alternate states where they matter. Inspect desktop and phone states when both are target layouts. For a native or inaccessible surface, try another relevant product or an official interactive demo. Open first-party walkthroughs or use supplied recordings and screenshots for states that cannot be exercised through the browser. Use manuals, release notes, store listings, and firsthand reviews to find additional capabilities and friction worth checking. Record each reference, edition or plan, device, and the actual route, screen, mode, or timecode you inspected. Label each finding as observed in use, documented, or unverified. Keep blocked states visible even when evidence from a substitute lets production continue.
 
-For each choice worth carrying over, keep a short note with the source, edition or state, what you observed, and where it belongs in the project. Make the reference inform a real implementation or verification decision. Prefer direct renderings, playable builds, or first-party gameplay and design material for the qualities you need to see.
+For live targets, follow the [browser evidence guide](browser-design-evidence.md). Count a live visit when you follow the normal flow through the visible, public or authorized interface and record what happens. Use search results for discovery and label static or recorded fallbacks with the access gap they cover.
 
-When work is delegated, assign a specialist to inspect the relevant reference and use REA if the host exposes it. Share the observed state, capture reference, and decision it supports with the worker who will build it. Inspect the resulting interaction or composition alongside the source at comparable states and sizes.
+## Inventory what users can do
+
+Map the relevant navigation, screens, controls, and transitions for each reference. Follow the actions and changes in state hiding behind labels, including secondary navigation, settings, and contextual controls. Pin role, platform, plan, edition, or mode when it changes what people can do. Check the following areas wherever they fit the requested surface.
+
+| Medium | Areas to inspect in use |
+| --- | --- |
+| Websites and stores | Navigation and links, listing and search, filter and detail, forms and calls to action, account or cart, checkout preview and subsequent states when available, phone layouts, and Back or return behavior. |
+| Apps | Onboarding and permissions, primary workflows and saved results, secondary actions, settings and accessibility, empty and error states, recovery, sync, and repeat use. |
+| Games | Start and tutorial, inputs and feedback, ordinary gameplay, a later encounter, modes, progression, settings and save state, win and loss, restart and replay. |
+
+Keep a coverage table in the working brief or shared plan. Start a row for each user-requested outcome and each distinct discovered capability that could fit the brief. Merge duplicates that deliver the same outcome and keep meaningful differences in behavior, state, or device.
+
+| Capability and variants | Source and evidence | Build decision and destination | Check and result |
+| --- | --- | --- | --- |
+| Return to filtered results from a detail page | Catalog peer, phone, apply a filter then open a card. Back restores the filter and result position. | Build in the list and detail routes. | Apply filter, open result, go Back, verify chip and scroll position. Pending until replayed in the delivered build. |
+
+Give every row a decision. Build each distinct in-scope capability, including useful features found in one peer. Point equivalent behaviors to the implementation that already serves the outcome. Record the specific scope reason for each exclusion and the evidence or dependency for each blocked or unverified item. Preserve user requirements, target platforms, and deliverable boundaries when making those decisions. A full feature-parity request includes every applicable capability of the named benchmark by default, including relevant documented capabilities whose runtime details still need verification.
+
+Before implementation, check that the required examples were inspected, each candidate has a decision, and each in-scope row has a destination and observable check. For a genuine access or tool limit, record what you tried, what evidence substitutes, and which states remain open. Proceed with the parts supported by evidence. When work is delegated, give each implementer the applicable rows, captures, and planned checks.
 
 ## Set the fidelity target
 
@@ -25,16 +43,15 @@ For example, a product catalog can take its scannable grid from one reference an
 
 ## Capture the evidence
 
-- Inspect supplied screenshots, design files, or accessible source first. Group screenshots that show different sizes or states of the same design. Infer only what the images support. For a live website, capture additional states or sizes when the choice depends on them. Record rendered measurements when fidelity requires them. Keep the browser, viewport, pixel ratio, fonts, scroll position, theme, and fixture data fixed when comparing captures.
+- Inspect supplied screenshots, design files, and project material first. For external examples, gather evidence from normal browsing and screenshots. Group screenshots that show different sizes or states of the same design. Infer only what the images support. For a live website, capture additional states or sizes when the choice depends on them. Record rendered measurements when fidelity requires them. Keep the browser, viewport, pixel ratio, fonts, scroll position, theme, and fixture data fixed when comparing captures.
 - Collect actual in-use reference images or footage when accessible. Use official screenshots, supplied captures, or public gameplay and product demonstrations with source attribution. For important details, point to the relevant crop, screen state, timecode, or accessible asset path. For gear or 3D, inspect silhouette, materials, scale in context, and how it reads across normal use and motion. Treat visual evidence and permission to use assets in the final deliverable as distinct. Use original, user-supplied, or appropriately licensed production assets.
 - For an interaction, record the trigger, the frames that communicate the change, timing and easing, the resting state, and what happens if the user repeats or interrupts it. Include keyboard, touch, reduced motion, and overflow where they affect the experience. Keep observed behavior distinct from inferred implementation details.
-- For a live web reference that informs the build, use REA browser capture if available through the host. Read the installed reverse-engineer-anything browser guide if available. Use the current schema for `capture_browser_scenario`, replay the relevant state in an isolated profile, and explicitly request screenshots for visual inspection. Pin the final visible state when timing matters. Authorized sessions can also use page inspection tools for computed values and state. Keep actions on the reference origin and prefer non-mutating flows. Retain the Evidence ID for claims based on the capture.
-- Use browser inspection, Playwright, or another available browser when REA is unavailable or you need additional computed styles, layout measurements, or timed frames. If browser interaction is unavailable, inspect supplied screenshots or first-party material and identify the missing observations.
-- If the user requests REA for a browser-game audit, run a controlled scenario on the player's normal route. Capture the actual gameplay canvas with the viewport and game state recorded. A DOM snapshot describes the interface around the canvas. Inspect the pixels for visual claims and capture separate motion or control evidence where the claim depends on timing. Keep the REA Evidence ID and report the operation that actually ran.
 
 ## Implement and compare
 
 Build the chosen layout, type, assets, and state changes using the project's components and original, user-supplied, or appropriately licensed assets. Carry a selected component across its real states and responsive sizes. For an original interpretation, build a signature moment that pushes a named quality further and check it alongside the surrounding design. Compare task flow and craft while checking the rendered interface has its own visual identity.
+
+Rerun the coverage table through the delivered product's normal entry points. For each in-scope row, observe the action, its outcome, and the applicable visual, device, or recovery behavior. Record the build location and result evidence. Recheck the references and their surrounding flows for missing rows, then implement and replay any recoverable in-scope gap. Report remaining exclusions, blocked states, and verification limits where they change what the user can expect.
 
 For an authorized exact match, build responsive behavior from the measured rules. Capture the reference and result from matching viewport, scroll position, and interaction state, then align them side by side or use an overlay and image diff. Inspect large layout differences first, then type, edges, images, and close-up detail. Replay the interaction and compare timings and intermediate states before claiming parity.
 

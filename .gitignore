@@ -1,0 +1,4 @@
+# Personal reference images stay on the owner's machine.
+assets/personal-board/
+node_modules/
+.DS_Store

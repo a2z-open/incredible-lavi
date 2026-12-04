@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Packing desk · Orchard Table</title
+  ><link rel="stylesheet" href="style.css" />
+  <body>
+    <header>
+      <div class="frame mast">
+        <strong><i aria-hidden="true">✳</i> Orchard Table</strong
+        ><span>Produce co-op</span>
+      </div>
+    </header>
+    <main class="frame">
+      <div class="hero">
+        <div>
+          <h1>Packing desk</h1>
+          <p>Build a bag from today’s produce.</p>
+        </div>
+        <div class="stamp">
+          <b>12</b><span>TOKENS<br />PER BAG</span>
+        </div>
+      </div>
+      <nav aria-label="Packing desk views">
+        <button id="invTab">Inventory</button
+        ><button id="bagTab">Current bag <span id="navCount">0</span></button>
+      </nav>
+      <div class="columns">
+        <section id="inventory">
+          <div class="sectionTitle">
+            <h2>Pack inventory</h2>
+            <small>6 varieties</small>
+          </div>
+          <div id="cards"></div>
+        </section>
+        <aside id="bag">
+          <div class="bagTop">
+            <span>CURRENT BAG</span><span id="packs"></span>
+          </div>
+          <div class="allow">
+            <b id="balance">12</b><span id="unit">tokens left</span>
+          </div>
+          <div id="meter" aria-hidden="true"></div>
+          <div id="used"></div>
+          <div id="entries"></div>
+          <div class="saved" id="saved"></div>
+        </aside>
+      </div>
+    </main>
+    <div class="sr" id="status" role="status"></div>
+    <script id="inventory-data" type="application/json">
+      {
+        "allowance": 12,
+        "packs": [
+          {
+            "id": "peas-small",
+            "name": "Snap peas",
+            "size": "Small punnet",
+            "tokens": 2,
+            "stock": 3
+          },
+          {
+            "id": "peas-family",
+            "name": "Snap peas",
+            "size": "Family punnet",
+            "tokens": 4,
+            "stock": 1
+          },
+          {
+            "id": "carrots",
+            "name": "Carrots",
+            "size": "Bunch",
+            "tokens": 3,
+            "stock": 4
+          },
+          {
+            "id": "turnips",
+            "name": "Hakurei turnips",
+            "size": "Bunch",
+            "tokens": 2,
+            "stock": 2
+          },
+          {
+            "id": "herbs",
+            "name": "Garden herbs",
+            "size": "Sprig pack",
+            "tokens": 1,
+            "stock": 5
+          },
+          {
+            "id": "berries",
+            "name": "Strawberries",
+            "size": "Pint",
+            "tokens": 5,
+            "stock": 2
+          }
+        ]
+      }
+    </script>
+    <script src="art.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

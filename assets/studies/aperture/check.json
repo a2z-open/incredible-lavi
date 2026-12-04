@@ -1,0 +1,68 @@
+{
+  "steps": [
+    {
+      "name": "The angled lens",
+      "scroll": 0,
+      "expect": {
+        "selector": "#lens-title",
+        "text": "Aperture"
+      }
+    },
+    {
+      "name": "Inspect the blades",
+      "scroll": 0.5,
+      "expect": {
+        "selector": "#blade-title",
+        "text": "Seven"
+      }
+    },
+    {
+      "name": "Operate the lens",
+      "scroll": 1,
+      "expect": {
+        "selector": "#stop-value",
+        "text": "f/2"
+      }
+    },
+    {
+      "name": "Close one stop",
+      "click": "#close-iris",
+      "expect": {
+        "selector": "#light-level",
+        "text": "50%"
+      }
+    },
+    {
+      "name": "Close a second stop by keyboard",
+      "focus": "#stop",
+      "press": "ArrowRight",
+      "expect": {
+        "selector": "#stop-value",
+        "text": "f/4"
+      }
+    },
+    {
+      "name": "Inspect the stopped-down iris",
+      "expect": {
+        "selector": "#lens-picture[src$=\"lens-35.webp\"]",
+        "attribute": "alt",
+        "value": "Front view of the seven-blade iris at f/4, admitting 25% of wide-open light."
+      }
+    },
+    {
+      "name": "Check the new exposure",
+      "expect": {
+        "selector": "#light-level",
+        "text": "25%"
+      }
+    },
+    {
+      "name": "Open one stop",
+      "click": "#open-iris",
+      "expect": {
+        "selector": "#stop-value",
+        "text": "f/2.8"
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#efe3c5">
+  <title>Paper Sky — a folded flight</title>
+  <link rel="stylesheet" href="sky.css">
+  <script defer src="valley.js"></script>
+  <script defer src="flight.js"></script>
+</head>
+<body>
+<main id="story">
+  <article id="stage" aria-label="Paper Sky flight course">
+    <div class="picture">
+      <canvas id="valley" aria-label="A folded paper glider above a cut-paper mountain valley."></canvas>
+      <div class="heading">
+        <p class="folio">A cut-paper flight</p>
+        <h1>Paper <em>Sky</em></h1>
+      </div>
+      <div id="hud" hidden>
+        <span id="rings">0 / 3 rings</span>
+        <span id="height">Level flight</span>
+      </div>
+    </div>
+    <footer>
+      <div class="instructions">
+        <h2 id="title">Unfold the valley</h2>
+        <p id="caption">Scroll into the pass to find the wind rings.</p>
+      </div>
+      <div class="controls">
+        <button id="back" hidden>Return to valley</button>
+        <div id="steer" hidden aria-label="Flight controls">
+          <button id="rise" aria-label="Hold to climb">↑<span> Climb</span></button>
+          <button id="sink" aria-label="Hold to dive">↓<span> Dive</span></button>
+        </div>
+        <button id="action" class="primary">View course <span aria-hidden="true">↘</span></button>
+      </div>
+    </footer>
+    <p class="sr" id="announce" aria-live="polite"></p>
+  </article>
+</main>
+<noscript>Enable JavaScript to unfold the paper valley and fly the course.</noscript>
+</body>
+</html>

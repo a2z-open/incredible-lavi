@@ -1,0 +1,84 @@
+{
+  "steps": [
+    {
+      "name": "A full morning press has a visible alternative",
+      "expect": { "selector": "#slot-0 .state", "text": "Full" }
+    },
+    {
+      "name": "See an entirely booked day",
+      "click": "#day-3",
+      "expect": { "selector": "#proof-title", "text": "Day fully booked" }
+    },
+    {
+      "name": "Find the next date with available presses",
+      "click": "#next-day",
+      "expect": {
+        "selector": "#day-4",
+        "attribute": "aria-pressed",
+        "value": "true"
+      }
+    },
+    {
+      "name": "Select the relief press with a keyboard",
+      "focus": "#slot-2",
+      "press": "Enter",
+      "expect": { "selector": "#proof-title", "text": "Letterpress" }
+    },
+    {
+      "name": "Review the chosen time",
+      "click": "#review",
+      "expect": { "selector": "#dialog-content dl", "text": "14:00–15:30" }
+    },
+    {
+      "name": "Return to the preserved selection",
+      "click": "#edit-selection",
+      "expect": {
+        "selector": "#slot-2",
+        "attribute": "aria-pressed",
+        "value": "true",
+        "focused": true,
+        "minTargetSize": 44
+      }
+    },
+    {
+      "name": "Choose an earlier Risograph session",
+      "click": "#slot-1",
+      "expect": { "selector": "#proof-title", "text": "Risograph" }
+    },
+    {
+      "name": "Check the replacement time",
+      "click": "#review",
+      "expect": { "selector": "#dialog-content dl", "text": "11:00–12:30" }
+    },
+    {
+      "name": "Reserve the press",
+      "click": "#confirm",
+      "expect": { "selector": "#dialog-title", "text": "Session booked" }
+    },
+    {
+      "name": "Reload and recover the booking",
+      "reload": true,
+      "expect": { "selector": "#slot-1 .state", "text": "Yours" }
+    },
+    {
+      "name": "Open the saved session slip",
+      "click": "#my-booking",
+      "expect": { "selector": "#dialog-content dl", "text": "11:00–12:30" }
+    },
+    {
+      "name": "Review releasing the booking",
+      "click": "#cancel-request",
+      "expect": { "selector": "#dialog-title", "text": "Release your session?" }
+    },
+    {
+      "name": "Release the place",
+      "click": "#release",
+      "expect": { "selector": "#dialog-title", "text": "Booking canceled" }
+    },
+    {
+      "name": "Verify the released session on reload",
+      "reload": true,
+      "expect": { "selector": "#booking-count", "text": "0" }
+    }
+  ]
+}

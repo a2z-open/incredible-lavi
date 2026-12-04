@@ -1,0 +1,60 @@
+{
+  "steps": [
+    {
+      "name": "Find the first marked slot",
+      "expect": { "selector": "#headline", "text": "Aim for slot 03" }
+    },
+    {
+      "name": "Choose slower practice",
+      "click": "#practice",
+      "expect": {
+        "selector": "#practice",
+        "attribute": "aria-pressed",
+        "value": "true"
+      }
+    },
+    {
+      "name": "Enable sound from the keyboard",
+      "focus": "#sound",
+      "press": "Enter",
+      "expect": {
+        "selector": "#sound",
+        "attribute": "aria-pressed",
+        "value": "true"
+      }
+    },
+    {
+      "name": "Mute the game",
+      "click": "#sound",
+      "expect": {
+        "selector": "#sound",
+        "attribute": "aria-pressed",
+        "value": "false"
+      }
+    },
+    {
+      "name": "Return to standard speed",
+      "click": "#standard",
+      "expect": {
+        "selector": "#standard",
+        "attribute": "aria-pressed",
+        "value": "true"
+      }
+    },
+    {
+      "name": "Check shelf before the first placement",
+      "expect": { "selector": "#count", "text": "0 / 5 tiles" }
+    },
+    {
+      "name": "Drop a tile and see its landing",
+      "focus": "#drop",
+      "press": "Space",
+      "expect": { "selector": ".placed, #last-landing:not([hidden])" }
+    },
+    {
+      "name": "Reload an empty shelf",
+      "reload": true,
+      "expect": { "selector": "#count", "text": "0 / 5 tiles" }
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#142b2b" />
+    <title>Switchyard · Copper Vale Railway</title>
+    <link rel="stylesheet" href="yard.css" />
+    <script defer src="yard.js"></script>
+  </head>
+  <body>
+    <main class="console" aria-label="Switchyard rail puzzle">
+      <header class="mast">
+        <div class="brand">
+          <span class="rail-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+          <h1>Switchyard</h1>
+        </div>
+        <div class="shift"><span>Shift</span> <strong id="shift-number">01 / 02</strong></div>
+      </header>
+      <div class="desk">
+        <section class="map-plate" aria-label="Interactive railway map">
+          <div class="map-top"><span>Copper Vale Railway</span><span id="map-time">Day shift</span></div>
+          <div class="map-wrap">
+            <canvas
+              id="map"
+              width="800"
+              height="480"
+              role="img"
+              aria-label="Illustrated rail map. The switches below choose the highlighted route."
+            ></canvas>
+            <button class="switch" id="switch-a" aria-describedby="a-route" aria-pressed="false">
+              <span>A</span>
+            </button>
+            <button class="switch" id="switch-b" aria-describedby="b-route" aria-pressed="false" hidden>
+              <span>B</span>
+            </button>
+          </div>
+          <div class="map-key">
+            <span class="key-rail" aria-hidden="true"></span> Set route <span class="key-gap"></span
+            ><span class="key-lever" aria-hidden="true">A</span> Tap a switch
+          </div>
+        </section>
+        <section class="ticket" aria-label="Dispatch order">
+          <div class="ticket-id"><span>Dispatch order</span><span id="order-number">01</span></div>
+          <h2 id="mission">Harbor local</h2>
+          <p id="objective">Deliver the engine to Harbor.</p>
+          <div class="manifest" aria-label="Current switch selections">
+            <div><span class="box">A</span><span id="a-route">Quarry</span></div>
+            <div id="b-row" hidden><span class="box">B</span><span id="b-route">Quarry</span></div>
+          </div>
+          <canvas class="consist" id="consist" width="520" height="210" aria-hidden="true"></canvas>
+          <div class="ticket-bottom">
+            <p class="signal" id="signal" role="status">
+              <i aria-hidden="true"></i><span id="message">Ready at the depot.</span>
+            </p>
+            <button id="dispatch" type="button">
+              <span id="action-label">Dispatch train</span><span aria-hidden="true">→</span>
+            </button>
+          </div>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

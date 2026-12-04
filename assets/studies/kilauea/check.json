@@ -1,0 +1,13 @@
+{
+  "steps": [
+    {"name":"Find the film credit beneath the first shot","expect":{"selector":"#film-title","text":"Kīlauea"}},
+    {"name":"Open the shot selection","click":"#shots","expect":{"selector":"#contact button[data-id='eyepiece']","text":"Eyepiece"}},
+    {"name":"Hold on the observer","click":"#contact button[data-id='eyepiece']","expect":{"selector":"#frame","attribute":"data-shot","value":"eyepiece"}},
+    {"name":"Select the crust from the keyboard","focus":"#contact button[data-id='seams']","press":"Enter","expect":{"selector":"#contact button[data-id='seams']","attribute":"aria-current","value":"true"}},
+    {"name":"Return to the control after browsing shots","press":"Escape","expect":{"selector":"#shots","focused":true}},
+    {"name":"Seek to the last shot","focus":"#seek","press":"End","expect":{"selector":"#frame","attribute":"data-shot","value":"lake"}},
+    {"name":"Return to the opening on the timeline","focus":"#seek","press":"Home","expect":{"selector":"#frame","attribute":"data-shot","value":"spatter"}},
+    {"name":"Read the camera credits","click":"#credits","expect":{"selector":"#credit-panel","text":"Richard Lyons"}},
+    {"name":"Close the credits and restore focus","press":"Escape","expect":{"selector":"#credits","focused":true}}
+  ]
+}

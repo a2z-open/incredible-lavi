@@ -1,0 +1,88 @@
+{
+  "steps": [
+    {
+      "name": "The glacier descent opens on the wing",
+      "expect": {
+        "selector": "#title",
+        "text": "Airshift",
+        "minTrackingEm": -0.04
+      }
+    },
+    {
+      "name": "Enter step practice",
+      "click": "#practice",
+      "expect": {
+        "selector": "#cue",
+        "text": "Bank left"
+      }
+    },
+    {
+      "name": "Cross the first gate level",
+      "click": "#cross",
+      "expect": {
+        "selector": "#result-title",
+        "text": "Gate missed."
+      }
+    },
+    {
+      "name": "Retry the same left gate",
+      "click": "#continue",
+      "expect": {
+        "selector": "#gate-number",
+        "text": "01 / 06"
+      }
+    },
+    {
+      "name": "Bank to match the gate by keyboard",
+      "focus": "#level",
+      "press": "ArrowLeft",
+      "expect": {
+        "selector": "#left",
+        "attribute": "aria-pressed",
+        "value": "true"
+      }
+    },
+    {
+      "name": "Clear the gate",
+      "click": "#cross",
+      "expect": {
+        "selector": "#cue",
+        "text": "Bank right"
+      }
+    },
+    {
+      "name": "Pause the descent",
+      "click": "#pause",
+      "expect": {
+        "selector": "#result-title",
+        "text": "Flight paused."
+      }
+    },
+    {
+      "name": "Resume at the same gate",
+      "click": "#continue",
+      "expect": {
+        "selector": "#gate-number",
+        "text": "02 / 06"
+      }
+    },
+    {
+      "name": "Bank to the right with the flight control",
+      "click": "#right",
+      "expect": {
+        "selector": "#right",
+        "attribute": "aria-pressed",
+        "value": "true",
+        "minTargetSize": 44
+      }
+    },
+    {
+      "name": "Clear the second gate",
+      "click": "#cross",
+      "expect": {
+        "selector": "#cue",
+        "text": "Wings level"
+      }
+    }
+  ]
+}

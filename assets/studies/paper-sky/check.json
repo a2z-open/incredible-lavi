@@ -1,0 +1,13 @@
+{
+  "steps": [
+    {"name":"Open the paper valley","expect":{"selector":"#title","text":"Unfold the valley"}},
+    {"name":"Unfold the wind course","scroll":1,"expect":{"selector":"#title","text":"The wind course"}},
+    {"name":"Reverse the scene","scroll":0,"expect":{"selector":"#title","text":"Unfold the valley"}},
+    {"name":"Reach the accessible launch point","click":"#action","expect":{"selector":"#action","text":"Launch glider","minTargetSize":44}},
+    {"name":"Take control of the glider","click":"#action","expect":{"selector":"#title","text":"Ride the wind"}},
+    {"name":"Pause the running simulation","press":"Escape","expect":{"selector":"#title","text":"Flight paused"}},
+    {"name":"Resume the same flight","click":"#action","expect":{"selector":"#title","text":"Ride the wind"}},
+    {"name":"Stop the resumed flight","click":"#action","expect":{"selector":"#back","text":"Return to valley"}},
+    {"name":"Leave the game for the opening","click":"#back","expect":{"selector":"#title","text":"Unfold the valley"}}
+  ]
+}

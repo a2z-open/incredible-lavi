@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f5f6f3" />
+    <title>Cutroom — Relay</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="identity">
+        <span class="cut-mark" aria-hidden="true"><i></i><i></i><i></i></span
+        ><strong>Cutroom</strong><span class="app-type">Color studio</span>
+      </div>
+      <div class="top-actions">
+        <button id="library" class="quiet-button" type="button">
+          Saved looks <span id="saved-count" class="count">0</span>
+        </button>
+        <button id="save" class="primary-button" type="button">
+          <span aria-hidden="true">+</span> Save look
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <div class="project-title">
+        <div>
+          <p class="eyebrow">Film still</p>
+          <h1>Relay</h1>
+        </div>
+        <div class="source-meta">
+          <span>relay.webp</span><span class="meta-size" id="size"></span>
+        </div>
+      </div>
+
+      <div class="workbench">
+        <section class="viewer-column" aria-label="Film preview and looks">
+          <div class="viewer">
+            <div class="picture" id="picture">
+              <img
+                class="source-frame"
+                src="relay.webp"
+                alt="A runner in vermilion crosses sunlit concrete stairs by the sea."
+              />
+              <canvas
+                class="grade-frame"
+                id="graded"
+                role="img"
+                aria-label="Color-adjusted view of the same runner"
+              ></canvas>
+              <div class="frame-tags" aria-hidden="true">
+                <span class="source-tag">Source</span
+                ><span class="grade-tag">Grade</span>
+              </div>
+              <div class="divider" aria-hidden="true"><span>‹ ›</span></div>
+              <input
+                id="wipe"
+                class="wipe"
+                type="range"
+                min="4"
+                max="96"
+                value="39"
+                step="1"
+                aria-label="Compare wipe position"
+              />
+            </div>
+            <div class="viewer-bar">
+              <button id="compare" type="button" aria-pressed="true">
+                <span class="compare-icon" aria-hidden="true"></span> Compare
+              </button>
+              <span id="wipe-position">39% source</span>
+              <output id="active-look" aria-label="Current look"
+                >Sundown</output
+              >
+            </div>
+          </div>
+
+          <div class="presets">
+            <h2>Starting looks</h2>
+            <div
+              class="preset-list"
+              id="presets"
+              role="group"
+              aria-label="Starting looks"
+            ></div>
+          </div>
+        </section>
+
+        <section class="tools" aria-label="Grading controls">
+          <div class="panel-heading">
+            <h2>Adjustments</h2>
+            <button
+              id="reset"
+              type="button"
+              class="text-button"
+              title="Return all adjustments to the ungraded source"
+            >
+              Reset
+            </button>
+          </div>
+          <div class="controls" id="controls"></div>
+          <section class="scope" aria-label="Luminance histogram">
+            <div class="scope-title">
+              <h3>Luminance</h3>
+              <span aria-hidden="true">Y</span>
+            </div>
+            <canvas
+              id="histogram"
+              width="460"
+              height="122"
+              role="img"
+              aria-label="Distribution of picture brightness, shadows to highlights"
+            ></canvas>
+            <div class="scope-axis">
+              <span>Shadows</span><span>Highlights</span>
+            </div>
+          </section>
+        </section>
+      </div>
+      <p id="notice" class="notice" role="status"></p>
+    </main>
+
+    <dialog id="save-dialog" aria-labelledby="save-heading">
+      <form id="save-form">
+        <div class="dialog-title">
+          <h2 id="save-heading">Save look</h2>
+          <button
+            class="close"
+            type="button"
+            data-close
+            aria-label="Close save dialog"
+          >
+            ×
+          </button>
+        </div>
+        <label for="look-name">Look name</label>
+        <input
+          id="look-name"
+          type="text"
+          autocomplete="off"
+          maxlength="52"
+          required
+        />
+        <p class="form-help" id="save-help">
+          Saves the current adjustments in this browser.
+        </p>
+        <p id="save-error" class="form-error" role="alert"></p>
+        <button class="primary-button" type="submit">Save look</button>
+      </form>
+    </dialog>
+    <dialog id="library-dialog" aria-labelledby="library-heading">
+      <div class="dialog-title">
+        <h2 id="library-heading">Saved looks</h2>
+        <button
+          class="close"
+          type="button"
+          data-close
+          aria-label="Close saved looks"
+        >
+          ×
+        </button>
+      </div>
+      <div id="list"></div>
+      <p id="library-note" class="form-help"></p>
+    </dialog>
+  </body>
+</html>

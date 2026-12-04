@@ -1,0 +1,57 @@
+{
+  "steps": [
+    {
+      "name": "Meet the bronze bell",
+      "expect": { "selector": "#title", "text": "Aftertone" }
+    },
+    {
+      "name": "Sound the complete note",
+      "click": ".playcta",
+      "expect": { "selector": ".playcta span", "text": "Stop the note" }
+    },
+    {
+      "name": "Stop the whole note by keyboard",
+      "focus": ".playcta",
+      "press": "Enter",
+      "expect": { "selector": ".playcta span", "text": "Listen to the note" }
+    },
+    {
+      "name": "Compare the spectra on a shared scale",
+      "scroll": 1,
+      "expect": { "selector": ".scale", "text": "SHARED SCALE" }
+    },
+    {
+      "name": "Hear the high bands at the strike",
+      "click": ".excerpt[data-seg=strike]",
+      "expect": {
+        "selector": ".excerpt[data-seg=strike] span",
+        "text": "Stop the strike"
+      }
+    },
+    {
+      "name": "Hear the low bands in the fade",
+      "click": ".excerpt[data-seg=fade]",
+      "expect": {
+        "selector": ".excerpt[data-seg=fade] span",
+        "text": "Stop the fade"
+      }
+    },
+    {
+      "name": "Return the fade to rest",
+      "focus": ".excerpt[data-seg=fade]",
+      "press": "Enter",
+      "expect": {
+        "selector": ".excerpt[data-seg=fade] span",
+        "text": "Hear the fade"
+      }
+    },
+    {
+      "name": "Repeat the fade",
+      "click": ".excerpt[data-seg=fade]",
+      "expect": {
+        "selector": ".excerpt[data-seg=fade] span",
+        "text": "Stop the fade"
+      }
+    }
+  ]
+}

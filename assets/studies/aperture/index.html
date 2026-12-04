@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#ebe7db">
+  <title>Aperture — Field Optics</title>
+  <link rel="stylesheet" href="study.css">
+  <script src="study.js" defer></script>
+</head>
+<body>
+  <main class="track" id="study" aria-label="Aperture, an interactive lens study">
+    <div class="waypoints" aria-hidden="true">
+      <span id="lens"></span><span id="diaphragm"></span><span id="exposure"></span>
+    </div>
+    <div class="studio" data-chapter="lens">
+      <header class="masthead">
+        <a class="maker" href="#lens" aria-label="Field Optics, back to the lens"><span class="maker-mark" aria-hidden="true">ƒ</span>Field Optics</a>
+        <a class="jump" href="#exposure">Aperture control <span aria-hidden="true">↘</span></a>
+      </header>
+      <div class="spread">
+        <div class="copy">
+          <section class="chapter" id="lens-copy" aria-labelledby="lens-title">
+            <h1 id="lens-title">Aperture<span>.</span></h1>
+            <p>Inside a 50 mm lens, seven steel blades give light its shape.</p>
+            <a class="advance" href="#diaphragm"><span aria-hidden="true">↓</span> Inside the lens</a>
+          </section>
+          <section class="chapter" id="blade-copy" aria-labelledby="blade-title" hidden>
+            <h2 id="blade-title">Seven<br><em>blades.</em></h2>
+            <p>As the blades overlap, the pupil narrows. Less light reaches the film.</p>
+            <a class="advance" href="#exposure"><span aria-hidden="true">↓</span> Operate the iris</a>
+          </section>
+          <section class="chapter" id="meter-copy" aria-labelledby="meter-title" hidden>
+            <h2 id="meter-title">Set the iris<span>.</span></h2>
+            <p>Close one full stop to halve the light. Shutter speed stays fixed.</p>
+            <div class="instrument" role="group" aria-label="Aperture simulator">
+              <div class="reading">
+                <div><label for="stop">Aperture</label><output id="stop-value" for="stop">f/2</output></div>
+                <div><span>Light admitted</span><output id="light-level" for="stop">100%</output></div>
+              </div>
+              <div class="dial">
+                <button type="button" id="open-iris" aria-label="Open iris one stop" disabled>−</button>
+                <input type="range" id="stop" min="0" max="6" step="1" value="0" aria-valuetext="f/2, 100 percent of wide-open light">
+                <button type="button" id="close-iris" aria-label="Close iris one stop">+</button>
+              </div>
+            </div>
+          </section>
+        </div>
+        <figure class="specimen">
+          <img id="lens-picture" src="frames/lens-00.webp" width="880" height="880" fetchpriority="high" alt="Oblique view of a black, finely milled 50 mm camera lens.">
+          <canvas id="projection" width="880" height="880" aria-hidden="true" hidden></canvas>
+          <figcaption id="caption">50 mm standard lens</figcaption>
+        </figure>
+      </div>
+      <nav class="chapters" aria-label="Study chapters">
+        <a href="#lens" aria-current="step"><span class="progress-line"></span>Lens</a>
+        <a href="#diaphragm"><span class="progress-line"></span>Diaphragm</a>
+        <a href="#exposure"><span class="progress-line"></span>Exposure</a>
+      </nav>
+    </div>
+  </main>
+  <noscript><p class="fallback">The seven blades close around a central opening. At f/2 the lens admits its maximum light. At f/4 it admits a quarter as much at the same shutter speed. Enable JavaScript to operate the iris.</p></noscript>
+</body>
+</html>

@@ -1,5 +1,7 @@
 # Original games
 
+For a contemporary spatial game, open [Airshift](../assets/studies/airshift/index.html). Follow an approaching gate in the playfield and inspect how the game communicates a bank, a miss and a retry. Choose visual cues that fit the genre you are building.
+
 ## Make it playable early
 
 Use the project's engine, conventions, and asset pipeline. For a new game, choose a runtime that fits the requested platform and scope. Build an original world and mechanics from the brief and use original, supplied, or licensed assets.
@@ -26,7 +28,23 @@ Repeat an important move under two conditions that should feel different, such a
 
 When play feels wrong, reproduce it before changing it. For example, a floaty jump may come from input delay, acceleration, or excess airtime. Find an observation that distinguishes the causes, tune the responsible behavior, and replay the same segment.
 
+## Give the player a choice they can read and test
+
+Open [Switchyard](../assets/studies/switchyard/index.html). Look at the track before dispatch, change a switch, predict the result, then watch the route. Lose deliberately and retry. On the later board, identify what has changed about the decision. Those are separate tests of teaching, feedback, recovery and depth. Choose equivalents for the requested genre. A rhythm game can change the syncopation of the next phrase, while a platformer can place a safe landing and a costly shortcut within reach of the same movement.
+
+List the minimum cues a player needs before committing, what can change during the action, and where the consequence is first visible. Place a cue in the playfield when the player must keep looking there. Put controls and explanations outside the critical action when they would obscure it. Make visually different situations mechanically different, and give a repeat attempt a short path from the result back to control. Keep choices legible with audio muted and with the available input device.
+
+Give the lobby, active turn and recovery their own visual priorities. A striking title or illustrated instrument can teach the theme on entry. Once play starts, turn that material into the playfield or give its space to the changing cue and the player's controls. Capture a short silent sequence at normal speed and actual phone size. Can someone tell whose turn it is, locate the next target before committing and see the result at the point of contact? If a stationary poster dominates all three frames, change the composition for play.
+
+Distinguish a wrong choice from a late choice or an out-of-range position. Show just enough of the expected and actual result to let the next attempt improve. Put retry, rehearsal or a replay of the cue where it can be used at that moment when it serves the game's difficulty. A slower practice speed suits a timing game, while one replay of an unfamiliar call can teach a memory game. Confirm recovery restores the intended challenge and that an experienced player can get straight back to it.
+
+Give game rules an explicit update order. Drive discrete puzzles from accepted player actions. For a time-dependent simulation that needs repeatability, advance its rules on a bounded fixed step and render the current or interpolated state. Clear held inputs when a session loses focus and resume deliberately. A background tab should not accumulate minutes of missed simulation and play them on return. Keep presentation effects disposable so a restart does not inherit an animation callback or score from the previous run. [Glenn Fiedler on simulation timesteps](https://www.gafferongames.com/post/fix_your_timestep/) · [Page Visibility API](https://developer.mozilla.org/en-US/docs/Web/API/Page_Visibility_API)
+
+Record a short input sequence at the ordinary entry point and the expected observable result at the decisive move. Try an alternate choice under the same starting conditions. Check the cue and result under touch or keyboard as promised, and play through a changed challenge after the first success. A responsive first action and a reachable end say different things. For browser games the [browser checker](browser-checks.md) can replay discrete decisions. For continuous input, fly through the [Paper Sky study](../assets/studies/paper-sky/index.html) and inspect how steering, pausing and resuming feel during actual play.
+
 ## Play through before handing off
+
+Play [Glaze Drop](../assets/studies/glaze-drop/index.html) with the sound off. Track the piece and its landing slot together, deliberately miss and identify where it landed before reading the message. For another timing mechanic, compare a still frame and a normal-speed pass on the smallest intended display. Reconsider background marks that compete with the moving subject or target. Keep the result visible long enough to inform the next attempt.
 
 - Launch the actual build in a browser or engine player. Play from the normal entry using real controls. Check that input produces feedback, the core challenge responds, each applicable success or failure state is reachable, and replay or restart clears the right state.
 - Check the inputs and display sizes the brief targets. Exercise the awkward case most likely to break play, such as lost focus, a missed input, a corner collision, or restarting twice. Inspect a frame during play and check runtime errors. For performance-sensitive work, check frame pacing or input response in a representative busy scene. Fix the clearest problem and replay the affected path.

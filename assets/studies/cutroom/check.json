@@ -1,0 +1,112 @@
+{
+  "steps": [
+    {
+      "name": "Read the selected film title",
+      "expect": {
+        "selector": "h1",
+        "text": "Relay",
+        "minTrackingEm": -0.04
+      }
+    },
+    {
+      "name": "Open the graded still",
+      "expect": {
+        "selector": "#active-look",
+        "text": "Sundown"
+      }
+    },
+    {
+      "name": "Move the source comparison",
+      "focus": "#wipe",
+      "press": "ArrowRight",
+      "expect": {
+        "selector": "#wipe-position",
+        "text": "40% source"
+      }
+    },
+    {
+      "name": "Inspect the full grade",
+      "click": "#compare",
+      "expect": {
+        "selector": "#wipe-position",
+        "text": "Full grade"
+      }
+    },
+    {
+      "name": "Choose a cool starting look",
+      "click": "#preset-glacier",
+      "expect": {
+        "selector": "#preset-glacier",
+        "attribute": "aria-pressed",
+        "value": "true"
+      }
+    },
+    {
+      "name": "Adjust the exposure",
+      "focus": "#exposure",
+      "press": "ArrowRight",
+      "expect": {
+        "selector": "#exposure-value",
+        "text": "+0.20 EV"
+      }
+    },
+    {
+      "name": "Name this version",
+      "click": "#save",
+      "expect": {
+        "selector": "#look-name",
+        "focused": true
+      }
+    },
+    {
+      "name": "Save the named look",
+      "focus": "#save-form button[type=submit]",
+      "press": "Enter",
+      "expect": {
+        "selector": "#saved-count",
+        "text": "1"
+      }
+    },
+    {
+      "name": "Reload the workspace",
+      "reload": true,
+      "expect": {
+        "selector": "#active-look",
+        "text": "Sundown"
+      }
+    },
+    {
+      "name": "Find the saved version",
+      "click": "#library",
+      "expect": {
+        "selector": ".saved-item",
+        "text": "Relay 1"
+      }
+    },
+    {
+      "name": "Reopen the graded version",
+      "click": ".saved-item",
+      "expect": {
+        "selector": "#active-look",
+        "text": "Relay 1"
+      }
+    },
+    {
+      "name": "Verify recovered exposure",
+      "focus": "#exposure",
+      "press": "ArrowLeft",
+      "expect": {
+        "selector": "#exposure-value",
+        "text": "+0.15 EV"
+      }
+    },
+    {
+      "name": "Return to source values",
+      "click": "#reset",
+      "expect": {
+        "selector": "#exposure-value",
+        "text": "0.00 EV"
+      }
+    }
+  ]
+}

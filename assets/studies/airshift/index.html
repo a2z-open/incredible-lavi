@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#c0d9de" />
+    <title>Airshift — Glacier Circuit</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="world.js"></script>
+    <script defer src="game.js"></script>
+  </head>
+  <body data-state="ready">
+    <main id="flight">
+      <canvas
+        id="world"
+        role="img"
+        aria-label="A silver wing flies above blue glacial ice toward an orange banked gate."
+      ></canvas>
+      <div class="topline">
+        <div class="course" aria-label="Airshift, glacier circuit">
+          <span class="mark" aria-hidden="true"></span>
+          <span>Glacier Circuit</span>
+        </div>
+        <div class="flight-actions">
+          <button id="sound" class="quiet" aria-pressed="false">
+            Sound off
+          </button>
+          <button id="pause" class="quiet" hidden>Pause</button>
+        </div>
+      </div>
+      <section id="intro" aria-labelledby="title">
+        <h1 id="title">Airshift<span>.</span></h1>
+        <p>
+          Match six gates above the glacial channel.
+          <br />
+          <span class="keyboard-hint">
+            <kbd>←</kbd>
+            <kbd>→</kbd>
+            to bank.
+            <kbd>↑</kbd>
+            to level.
+          </span>
+          <span class="touch-hint">Tap left, level or right to bank.</span>
+        </p>
+        <div class="start-options">
+          <button id="start" class="primary">
+            Start flight
+            <span aria-hidden="true">↗</span>
+          </button>
+          <button id="practice" class="secondary">Step practice</button>
+        </div>
+      </section>
+      <section id="readout" hidden aria-label="Current gate">
+        <div class="gate-count">
+          GATE
+          <b id="gate-number">01 / 06</b>
+        </div>
+        <strong id="cue">Bank left</strong>
+        <div class="race-progress" aria-hidden="true" id="steps"></div>
+        <span id="feedback"></span>
+      </section>
+      <section id="result" hidden aria-labelledby="result-title">
+        <p id="result-count"></p>
+        <h2 id="result-title"></h2>
+        <p id="result-note"></p>
+        <div class="result-actions">
+          <button id="continue" class="primary">
+            Retry gate
+            <span aria-hidden="true">↗</span>
+          </button>
+          <button id="home" class="secondary">Back to start</button>
+        </div>
+      </section>
+      <div id="bank-controls" hidden>
+        <div class="bank-options" role="group" aria-label="Wing position">
+          <button id="left" aria-pressed="false">
+            <i class="lean left" aria-hidden="true"></i>
+            Left
+            <kbd aria-hidden="true">←</kbd>
+          </button>
+          <button id="level" aria-pressed="true">
+            <i class="lean" aria-hidden="true"></i>
+            Level
+            <kbd aria-hidden="true">↑</kbd>
+          </button>
+          <button id="right" aria-pressed="false">
+            <i class="lean right" aria-hidden="true"></i>
+            Right
+            <kbd aria-hidden="true">→</kbd>
+          </button>
+        </div>
+        <button id="cross" class="primary" hidden>
+          Cross gate
+          <span aria-hidden="true">↑</span>
+        </button>
+      </div>
+      <span id="announcement" class="sr" aria-live="polite"></span>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#141413">
+  <title>Kīlauea</title>
+  <link rel="stylesheet" href="player.css">
+  <script src="cuts.js" defer></script>
+  <script src="player.js" defer></script>
+</head>
+<body>
+  <main id="screening" aria-labelledby="film-title">
+    <div class="frame" id="frame">
+      <video id="film" muted playsinline preload="none" aria-label="Kīlauea, footage from the summit vent lava lake" aria-describedby="shot-description"></video>
+      <picture id="still-picture">
+        <source media="(max-width:699px)" srcset="media/poster-portrait.webp">
+        <img id="still" src="media/poster-wide.webp" alt="The lava lake at Kīlauea." fetchpriority="high">
+      </picture>
+    </div>
+    <div class="dock">
+      <h1 id="film-title">Kīlauea</h1>
+      <div class="transport" aria-label="Playback controls" role="group">
+        <button type="button" id="play" aria-label="Play film"><span class="symbol" aria-hidden="true"></span><span class="transport-word">Play</span></button>
+        <label class="seek-wrapper">
+          <span class="screen-reader">Film position</span>
+          <input type="range" id="seek" min="0" max="1" step="0.1" value="0">
+        </label>
+        <span id="clock" aria-hidden="true">0:00</span>
+      </div>
+      <button type="button" id="sound" hidden>Sound off</button>
+      <button type="button" id="shots" aria-expanded="false" aria-controls="shot-panel">Shots<span class="chevron" aria-hidden="true"></span></button>
+      <button type="button" id="credits" aria-expanded="false" aria-controls="credit-panel">Credits</button>
+    </div>
+    <p id="notice" role="status" hidden></p>
+    <section id="shot-panel" aria-label="Choose a shot" hidden><div id="contact"></div></section>
+    <section id="credit-panel" aria-label="Film credits" hidden>
+      <p>Halemaʻumaʻu, Hawaiʻi. July 2016.</p>
+      <dl>
+        <dt>Footage</dt><dd>U.S. Geological Survey</dd>
+        <dt>Camera</dt><dd>Richard Lyons and Stephen M. Wessells</dd>
+        <dt>Executive producer</dt><dd>Janet Babb</dd>
+      </dl>
+      <a href="https://www.usgs.gov/media/videos/kilauea-volcano-halemaumau-crater-summit-vent-lava-lake-4k" target="_blank" rel="noopener">Original footage and shot list</a>
+    </section>
+    <p id="shot-description" class="screen-reader"></p>
+    <noscript><p class="offline">Watch the <a href="media/wide.mp4">wide film</a> or <a href="media/portrait.mp4">portrait film</a>.</p></noscript>
+  </main>
+</body>
+</html>

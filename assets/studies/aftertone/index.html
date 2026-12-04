@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#151315" />
+    <title>Aftertone · Instrument Museum</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="#top"
+        ><svg aria-hidden="true" viewBox="0 0 32 32">
+          <g stroke="currentColor" stroke-width="2">
+            <path d="M2 14v4m4-8v12m4-16v20m4-24v28m4-24v20m4-16v12m4-8v4" />
+          </g></svg
+        >Instrument Museum</a
+      >
+      <nav aria-label="Exhibit navigation">
+        <a href="#field">Field notes</a
+        ><a href="#station">Listening station ↗</a>
+      </nav>
+    </header>
+    <main id="top">
+      <section class="hero" aria-labelledby="title">
+        <div class="art">
+          <img class="orbit" src="field.svg" alt="" /><img
+            class="bell"
+            src="bell.webp"
+            alt="Bronze bell with raised rings and a suspended clapper"
+          />
+        </div>
+        <div class="intro">
+          <div class="eyebrow"><i></i> SOUND EXHIBIT <span>/</span> 001</div>
+          <h1 id="title">Aftertone<span>.</span></h1>
+          <p>
+            One bronze bell. Eight seconds.<br />Follow a single strike into
+            silence.
+          </p>
+          <button class="playcta" data-seg="whole">
+            <b class="icon">▶</b><span>Listen to the note</span
+            ><small>00:08</small>
+          </button>
+        </div>
+        <div class="figure mono"><span>FIG. 01</span> &nbsp; BRONZE BELL</div>
+        <a class="scroll mono" href="#field">↓ &nbsp; SCROLL TO EXPLORE</a>
+      </section>
+      <section class="station" id="station">
+        <div class="stationHead">
+          <div class="eyebrow"><i></i> LISTENING STATION</div>
+          <span class="mono" id="clock">00:00 / 00:08</span>
+        </div>
+        <div class="console">
+          <div class="options" aria-label="Audio excerpts">
+            <button data-seg="whole" aria-pressed="false">
+              Whole note <small>8 s</small></button
+            ><button data-seg="strike" aria-pressed="false">
+              First second <small>1 s</small></button
+            ><button data-seg="fade" aria-pressed="false">
+              Final three <small>3 s</small>
+            </button>
+          </div>
+          <div class="wave">
+            <img
+              id="signal"
+              src="whole.svg"
+              alt="Whole note waveform, loud at first and tapering toward silence"
+            />
+            <div id="cursor"></div>
+          </div>
+          <button class="transport" aria-label="Play whole note">▶</button>
+        </div>
+        <span id="status" role="status" class="sr"
+          >Ready to play the whole note.</span
+        >
+      </section>
+      <section id="field">
+        <div class="bridge">
+          <div>
+            <div class="fieldlabel eyebrow">
+              FIELD NOTES <span>/</span> FIG. 01
+            </div>
+            <h2>Inside the note<span>.</span></h2>
+            <p>Read each band as a tone. The higher bands disappear first.</p>
+          </div>
+          <img src="bell.webp" alt="" class="specimen" />
+        </div>
+        <div class="plates">
+          <div class="scale">SHARED SCALE <span>0 — 3.2 kHz ↑</span></div>
+          <div class="pair">
+            <article>
+              <div class="plateHead">
+                <div>
+                  <div class="time mono">00:00 — 00:01</div>
+                  <h3>The strike</h3>
+                </div>
+              </div>
+              <figure class="spectrum">
+                <img
+                  src="strike.png"
+                  alt="Bright high bands rise above several lower tones."
+                />
+              </figure>
+              <button class="excerpt" data-seg="strike">
+                <b aria-hidden="true">▶</b> <span>Hear the strike</span>
+              </button>
+              <p>
+                The clapper meets bronze. Many tones ring together, giving the
+                attack its bright, metallic edge.
+              </p>
+            </article>
+            <article>
+              <div class="plateHead">
+                <div>
+                  <div class="time mono">00:05 — 00:08</div>
+                  <h3>The fade</h3>
+                </div>
+              </div>
+              <figure class="spectrum">
+                <img
+                  src="fade.png"
+                  alt="The high bands are gone. A faint low band remains."
+                />
+              </figure>
+              <button class="excerpt" data-seg="fade">
+                <b aria-hidden="true">▶</b> <span>Hear the fade</span>
+              </button>
+              <p>
+                Three seconds from silence, only a few low tones remain. Listen
+                for their slow pulse.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      Instrument Museum
+      <small>Original digital render · Synthesized bronze bell</small
+      ><a href="#top">Back to top ↑</a>
+    </footer>
+    <script src="bell-audio.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#f7f5ea" />
+    <title>Press schedule · Proofroom</title>
+    <link rel="stylesheet" href="studio.css" />
+    <script src="studio.js" defer></script>
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="mast">
+        <a
+          class="brand"
+          href="#main"
+          aria-label="Proofroom, go to press schedule"
+          ><i class="brandmark" aria-hidden="true"></i> Proofroom</a
+        >
+        <button id="my-booking" class="quiet">
+          My booking <span id="booking-count">0</span>
+        </button>
+      </header>
+      <main id="main" tabindex="-1">
+        <div class="title-line">
+          <div>
+            <p class="eyebrow">Open studio reservations</p>
+            <h1>Press schedule<span>.</span></h1>
+          </div>
+          <p id="week-range" class="week-range"></p>
+        </div>
+        <div class="worktop">
+          <section class="schedule" aria-label="Available press sessions">
+            <div
+              id="days"
+              class="days"
+              role="group"
+              aria-label="Choose a studio day"
+            ></div>
+            <div class="session-head">
+              <h2 id="day-heading"></h2>
+              <span>Studio local time</span>
+            </div>
+            <div
+              id="slots"
+              class="slots"
+              role="group"
+              aria-labelledby="day-heading"
+            ></div>
+            <button id="next-day" class="quiet" hidden>
+              Find the next open day →
+            </button>
+          </section>
+          <aside class="ticket" aria-labelledby="proof-title">
+            <div class="plate">
+              <canvas
+                id="art"
+                width="720"
+                height="380"
+                role="img"
+                aria-label="Sample of the press's ink and line work"
+              ></canvas>
+            </div>
+            <div class="ticket-body">
+              <div class="ticket-meta">
+                <span>Press proof</span><span id="paper"></span>
+              </div>
+              <h2 id="proof-title"></h2>
+              <p id="process"></p>
+              <div id="inks" class="inks"></div>
+              <div id="selection" class="selection" aria-live="polite"></div>
+              <button id="review" class="primary">
+                Review session <span aria-hidden="true">↗</span>
+              </button>
+            </div>
+          </aside>
+        </div>
+      </main>
+      <footer>
+        Fictional studio schedule <span>Bookings stay on this device.</span>
+      </footer>
+    </div>
+    <p id="notice" class="message" role="status"></p>
+    <dialog id="dialog" aria-labelledby="dialog-title">
+      <div class="dialog-head">
+        <span class="eyebrow">Proofroom / Session slip</span
+        ><button id="close-dialog" class="close" aria-label="Close">×</button>
+      </div>
+      <div id="dialog-content"></div>
+    </dialog>
+    <noscript
+      >Enable JavaScript to compare sessions and save a booking on this
+      device.</noscript
+    >
+  </body>
+</html>

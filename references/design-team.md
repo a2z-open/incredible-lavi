@@ -2,7 +2,7 @@
 
 ## Divide outcomes
 
-For substantial work, spawn specialists when they can own distinct outcomes and the harness supports it. Respect the user's model and count choices and actual tool limits. In Codex, when the user also invokes Lavi Swarm, follow that skill's model, count, and dependency instructions. On any host, proceed with the capabilities it exposes. If it cannot delegate, tackle the same independent outcomes in order and do a separate integrated review.
+For substantial work, use specialists when they can own distinct outcomes and the session supports delegation. Respect the user's model and count choices and actual tool limits. Give reference researchers the same [browser evidence rules](browser-design-evidence.md). When delegation is unavailable, tackle the independent outcomes in order and do a separate integrated review.
 
 The lead owns the combined deliverable. Research specialists can work during planning. Before implementation, give every implementer the same [shared plan](planning.md) and an assignment tailored to their work. Provide the plan itself or a location each worker can access. Provide the actual relevant images, captures, or linked footage as well as annotations. If the agent tool cannot carry images, use a shared readable location or link and an exact frame description. Check that important references are viewable and pass the same direction, shared rules, and intended signature to the implementation team.
 

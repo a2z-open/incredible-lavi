@@ -1,0 +1,16 @@
+{
+  "steps": [
+    {"name":"Harbor order at depot","expect":{"selector":"#mission","text":"Harbor local"}},
+    {"name":"Wrong terminal has a recoverable result","click":"#dispatch","expect":{"selector":"#message","text":"At Quarry."}},
+    {"name":"Return engine to depot","click":"#dispatch","expect":{"selector":"#message","text":"Ready at the depot."}},
+    {"name":"Throw A with keyboard","focus":"#switch-a","press":"Enter","expect":{"selector":"#a-route","text":"Harbor"}},
+    {"name":"Deliver first train","click":"#dispatch","expect":{"selector":"#message","text":"First shift cleared."}},
+    {"name":"Take the mail order","click":"#dispatch","expect":{"selector":"#mission","text":"Evening mail"}},
+    {"name":"Set B for Harbor","click":"#switch-b","expect":{"selector":"#b-route","text":"Harbor"}},
+    {"name":"Detect a missed pickup at the correct terminal","click":"#dispatch","expect":{"selector":"#message","text":"without the mail"}},
+    {"name":"Retry with existing route","click":"#dispatch","expect":{"selector":"#b-route","text":"Harbor"}},
+    {"name":"Route A through the mill","click":"#switch-a","expect":{"selector":"#a-route","text":"Via mill"}},
+    {"name":"Deliver the mail to Harbor","click":"#dispatch","expect":{"selector":"#message","text":"Both shifts cleared!"}},
+    {"name":"Start the next game from the original route","click":"#dispatch","expect":{"selector":"#a-route","text":"Quarry"}}
+  ]
+}

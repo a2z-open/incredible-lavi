@@ -1,0 +1,74 @@
+{
+  "steps": [
+    {
+      "name": "Start with the full allowance",
+      "expect": { "selector": "#navCount", "text": "12 left" }
+    },
+    {
+      "name": "Choose the family punnet with the keyboard",
+      "focus": "#add-peas-family",
+      "press": "Enter",
+      "expect": { "selector": "#add-peas-family", "text": "All in bag" }
+    },
+    {
+      "name": "Add a pint of berries",
+      "click": "#add-berries",
+      "expect": { "selector": "#navCount", "text": "3 left" }
+    },
+    {
+      "name": "Use the final three tokens",
+      "click": "#add-carrots",
+      "expect": { "selector": "#navCount", "text": "0 left" }
+    },
+    {
+      "name": "Add herbs to an over-budget draft",
+      "click": "#add-herbs",
+      "expect": { "selector": "#navCount", "text": "1 over" }
+    },
+    {
+      "name": "Inspect the overage",
+      "click": "#bagTab",
+      "expect": { "selector": "#unit", "text": "token over" }
+    },
+    {
+      "name": "Keep keyboard focus after increasing the herb quantity",
+      "focus": "#plus-herbs",
+      "press": "Enter",
+      "expect": {
+        "selector": "#plus-herbs",
+        "focused": true,
+        "minTargetSize": 44
+      }
+    },
+    {
+      "name": "Remove the excess herbs by keyboard",
+      "focus": "#remove-herbs",
+      "press": "Enter",
+      "expect": { "selector": "#navCount", "text": "0 left" }
+    },
+    {
+      "name": "Recover the corrected allowance from disk",
+      "reload": true,
+      "expect": { "selector": "#navCount", "text": "0 left" }
+    },
+    {
+      "name": "Reopen the saved bag",
+      "click": "#bagTab",
+      "expect": { "selector": "#packs", "text": "3 packs" }
+    },
+    {
+      "name": "Remove the family punnet",
+      "click": "#remove-peas-family",
+      "expect": { "selector": "#navCount", "text": "4 left" }
+    },
+    {
+      "name": "Return to the newly available punnet",
+      "click": "#invTab",
+      "expect": {
+        "selector": "#add-peas-family",
+        "text": "+ Add",
+        "minTargetSize": 44
+      }
+    }
+  ]
+}

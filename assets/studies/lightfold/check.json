@@ -1,0 +1,53 @@
+{
+  "steps": [
+    {
+      "name": "View the whole form beside the cut edge",
+      "expect": {
+        "selector": "#title",
+        "text": "Lightfold",
+        "minTrackingEm": -0.04
+      }
+    },
+    {
+      "name": "Raise the physical light from the opening",
+      "click": "#right",
+      "expect": { "selector": "#degrees", "text": "+15°" }
+    },
+    {
+      "name": "See the reflected light change",
+      "expect": { "selector": "#lamp-plate[src$='lamp-05.webp']" }
+    },
+    {
+      "name": "Return to the center light",
+      "click": "#reset",
+      "expect": { "selector": "#lamp-plate[src$='shot-38.webp']" }
+    },
+    {
+      "name": "Move the camera to the crease",
+      "click": "a[href='#surface']",
+      "expect": { "selector": "#sculpture[src$='shot-19.webp']" }
+    },
+    {
+      "name": "Examine the cut edge",
+      "click": "a[href='#light']",
+      "expect": { "selector": "#sculpture[src$='shot-38.webp']" }
+    },
+    {
+      "name": "Reverse the camera using its position slider",
+      "focus": "#frame",
+      "press": "ArrowLeft",
+      "expect": { "selector": "#sculpture[src$='shot-37.webp']" }
+    },
+    {
+      "name": "Turn the lamp left with the keyboard",
+      "focus": "#angle",
+      "press": "ArrowLeft",
+      "expect": { "selector": "#lamp-plate[src$='lamp-03.webp']" }
+    },
+    {
+      "name": "Return to the starting silhouette",
+      "click": "a[href='#form']",
+      "expect": { "selector": "#sculpture[src$='shot-00.webp']" }
+    }
+  ]
+}

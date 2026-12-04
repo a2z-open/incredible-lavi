@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#d8d9ce" />
+    <title>Lightfold</title>
+    <link rel="preload" as="image" href="media/shot-00.webp" />
+    <link rel="preload" as="image" href="media/shot-38.webp" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="experience.js"></script>
+  </head>
+  <body>
+    <main class="studio" aria-label="Lightfold interactive sculpture">
+      <section class="bench camera" aria-label="Camera study">
+        <div class="field" id="camera-field">
+          <div class="camera-plate">
+            <img
+              id="sculpture"
+              src="media/shot-00.webp"
+              alt="A single pleated aluminum ribbon folds back through its open center."
+              draggable="false"
+            />
+          </div>
+          <h1 id="title">Lightfold</h1>
+        </div>
+        <div class="deck">
+          <div class="control-row">
+            <label for="frame">Camera</label>
+            <button type="button" id="play">
+              <span class="play-mark" aria-hidden="true"></span
+              ><span id="play-label">Play</span>
+            </button>
+          </div>
+          <input
+            type="range"
+            id="frame"
+            min="0"
+            max="38"
+            step="1"
+            value="0"
+            aria-label="Camera position"
+            aria-valuetext="Form"
+          />
+          <nav aria-label="Camera views">
+            <a href="#form" data-frame="0" aria-current="location">Form</a>
+            <a href="#surface" data-frame="19">Crease</a>
+            <a href="#light" data-frame="38">Edge</a>
+          </nav>
+        </div>
+      </section>
+      <section class="bench lighting" aria-label="Light study">
+        <div class="field" id="lamp-field">
+          <img
+            id="lamp-plate"
+            src="media/shot-38.webp"
+            alt="Close view of the lower cut edge, illuminated at 0 degrees."
+            draggable="false"
+          />
+        </div>
+        <div class="deck">
+          <div class="control-row">
+            <label for="angle">Light angle</label>
+            <output id="degrees" for="angle">0°</output>
+          </div>
+          <input
+            type="range"
+            id="angle"
+            min="-60"
+            max="60"
+            value="0"
+            step="15"
+            aria-label="Light angle"
+            aria-valuetext="0 degrees"
+          />
+          <div class="lamp-keys">
+            <button type="button" id="left" aria-label="Move light left">
+              −
+            </button>
+            <button type="button" id="reset" disabled>Reset</button>
+            <button type="button" id="right" aria-label="Move light right">
+              +
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
