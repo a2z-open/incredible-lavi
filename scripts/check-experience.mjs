@@ -317,7 +317,9 @@ function inspectViewport() {
       if (perLine > 90) findings.push({level:'warn', rule:'long-measure', where:where(el), text:sample(el), charsPerLine:Math.round(perLine)});
     }
     const behind = backdrop(el, Math.min(Math.max(rect.left + Math.min(rect.width / 2, 12), 0), vw - 1), Math.min(Math.max(rect.top + rect.height / 2, 0), vh - 1));
-    if (!behind || behind.covered) continue;
+    // Text over imagery cannot be measured from styles; list it for a look by eye.
+    if (!behind) { findings.push({level:'check', rule:'over-media', where:where(el), text:sample(el)}); continue; }
+    if (behind.covered) continue;
     const fg = rgba(style.webkitTextFillColor && style.webkitTextFillColor !== style.color ? style.webkitTextFillColor : style.color);
     fg.a *= o;
     if (fg.a === 0) continue;
@@ -398,7 +400,10 @@ async function sweep(page, phone) {
     } finally { await narrow.close(); }
   }
   const findings = [...found.values()];
-  return {fail:findings.filter(f => f.level === 'fail').length, warn:findings.filter(f => f.level === 'warn').length, findings};
+  const order = {fail:0, warn:1, check:2};
+  findings.sort((a, b) => order[a.level] - order[b.level]);
+  const tally = level => findings.filter(f => f.level === level).length;
+  return {fail:tally('fail'), warn:tally('warn'), check:tally('check'), findings};
 }
 
 async function run(browser, settings, viewport, motion) {
@@ -485,7 +490,7 @@ async function main() {
         report.runs.push(result);
         console.log([result.ok ? 'PASS' : 'FAIL',viewport,motion,result.steps.length + '/' + scenario.steps.length].join(' '));
         if (result.sweep) {
-          console.log('  sweep: ' + result.sweep.fail + ' fail, ' + result.sweep.warn + ' warn');
+          console.log('  sweep: ' + result.sweep.fail + ' fail, ' + result.sweep.warn + ' warn, ' + result.sweep.check + ' over imagery to check by eye');
           for (const f of result.sweep.findings.slice(0, 10)) {
             const detail = Object.entries(f).filter(([k]) => !['level','rule','where'].includes(k)).map(([k,v]) => k + '=' + JSON.stringify(v)).join(' ');
             console.log('  ' + f.level.toUpperCase() + ' ' + f.rule + ' ' + f.where + (detail ? ' ' + detail : ''));

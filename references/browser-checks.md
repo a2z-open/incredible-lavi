@@ -43,7 +43,7 @@ Add `--sweep` to inspect the whole page after a pass completes its steps. The ch
 
 | Finding | Level | What it means |
 | --- | --- | --- |
-| `contrast` | fail | Text measured against a solid background falls below 4.5:1, or 3:1 for large text. Text over images, gradients or media is not measured. Check it in the screenshots at the busiest frame. |
+| `contrast` | fail | Text measured against a solid background falls below 4.5:1, or 3:1 for large text. Text over images, gradients or media is not measured; see `over-media`. |
 | `narrow-overflow` | fail | On the phone pass, a fresh load at 320 CSS px scrolls sideways. |
 | `invisible-text` | warn | Text stays transparent after scrolling to it and waiting, often a reveal that never ran. |
 | `tight-tracking` | warn | A heading is tracked tighter than −0.04 em. |
@@ -52,10 +52,11 @@ Add `--sweep` to inspect the whole page after a pass completes its steps. The ch
 | `side-stripe` | warn | A rounded box has a thick border on one side only. |
 | `long-measure` | warn | A paragraph runs past about 90 characters per line. |
 | `tiny-text` | warn | A sentence of running text is set below 12 px. |
+| `over-media` | check | Text sits over an image, gradient, video or canvas, so its contrast could not be measured. Read each one by eye at the busiest frame, and with glass or overlays at their most transparent. |
 
-A failing finding fails the pass. Warnings point at [defaults](defaults-to-refuse.md) and [floor](craft-floor.md) items worth a look. A brief, brand or recorded exception can justify any of them. Findings appear in `report.json` under each run's `sweep`, and the first ten print to the console. Judge the screenshots before reading this list, as the [review guide](detail.md#judge-before-reading-the-tools) describes.
+A failing finding fails the pass. Checks never fail it; the console counts them so they are not mistaken for a pass. Warnings point at [defaults](defaults-to-refuse.md) and [floor](craft-floor.md) items worth a look. A brief, brand or recorded exception can justify any of them. Findings appear in `report.json` under each run's `sweep`, and the first ten print to the console. Judge the screenshots before reading this list, as the [review guide](detail.md#judge-before-reading-the-tools) describes.
 
-To confirm the sweep works in a new setup, run `node "$LAVI/scripts/test-sweep.mjs"` with the same `--browser` option you pass to the checker. It checks a page with known flaws and a clean page.
+To confirm the sweep works in a new setup, run `node "$LAVI/scripts/test-sweep.mjs"` with the same `--browser` option you pass to the checker. It checks a page with known flaws and a clean page, including text over a canvas and an image.
 
 ## Read the evidence
 
