@@ -33,4 +33,5 @@ const sound = check('sweep-sound.html');
 assert.equal(sound.code, 0, 'the sound page should pass: ' + JSON.stringify(sound.report.runs.map(r => r.sweep)));
 const overMedia = sound.report.runs[0].sweep.findings.filter(f => f.rule === 'over-media');
 assert.ok(overMedia.length > 0 && overMedia.every(f => f.level === 'check'), 'text over the canvas and image is listed for a look by eye');
+for (const id of ['p#under', 'p#deco']) assert.ok(overMedia.some(f => f.where.startsWith(id)), id + ' is listed even under a see-through button or hidden from assistive tech');
 console.log('sweep self-test passed');

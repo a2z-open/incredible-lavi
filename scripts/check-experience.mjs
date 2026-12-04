@@ -257,8 +257,9 @@ function inspectViewport() {
     const at = stack.indexOf(el);
     // Text that cannot be hit-tested may sit over layers the stack does not report.
     if (at === -1) return null;
-    // Something unrelated painted above the text at this point covers it.
-    if (stack.slice(0, at).some(n => !el.contains(n))) return {covered:true};
+    // Something unrelated painted above the text covers it, unless it is see-through, like a full-card button.
+    const clear = n => !complex(n) && rgba(getComputedStyle(n).backgroundColor).a * opacity(n) < 0.05;
+    if (stack.slice(0, at).some(n => !el.contains(n) && !clear(n))) return {covered:true};
     const below = stack.slice(at);
     const layers = [];
     let alpha = 0;
@@ -271,7 +272,7 @@ function inspectViewport() {
     }
     return layers.reverse().reduce((color, layer) => over(layer, color), {r:255, g:255, b:255, a:1});
   };
-  const skip = el => el.closest('[aria-hidden="true"], [inert], :disabled, [aria-disabled="true"], [role="tooltip"], noscript, script, style, template, option');
+  const skip = el => el.closest('[inert], :disabled, [aria-disabled="true"], [role="tooltip"], noscript, script, style, template, option');
 
   const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
     acceptNode: t => t.textContent.trim().length > 1 ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT,
@@ -293,6 +294,12 @@ function inspectViewport() {
     const o = opacity(el);
     if (o < 0.05) { candidates.push(el); continue; }
     seen.add(el);
+    const px = Math.min(Math.max(rect.left + Math.min(rect.width / 2, 12), 0), vw - 1), py = Math.min(Math.max(rect.top + rect.height / 2, 0), vh - 1);
+    // Text hidden from assistive tech is still read by eye; only imagery behind it needs a look.
+    if (el.closest('[aria-hidden="true"]')) {
+      if (!backdrop(el, px, py)) findings.push({level:'check', rule:'over-media', where:where(el), text:sample(el)});
+      continue;
+    }
     // Running text only; short labels and readouts are left to the reviewer.
     if (size < 12 && el.textContent.trim().length >= 40) findings.push({level:'warn', rule:'tiny-text', where:where(el), text:sample(el), fontPx:size});
     const next = el.nextElementSibling;
@@ -316,7 +323,7 @@ function inspectViewport() {
       const perLine = el.textContent.trim().length / Math.max(lines, 1);
       if (perLine > 90) findings.push({level:'warn', rule:'long-measure', where:where(el), text:sample(el), charsPerLine:Math.round(perLine)});
     }
-    const behind = backdrop(el, Math.min(Math.max(rect.left + Math.min(rect.width / 2, 12), 0), vw - 1), Math.min(Math.max(rect.top + rect.height / 2, 0), vh - 1));
+    const behind = backdrop(el, px, py);
     // Text over imagery cannot be measured from styles; list it for a look by eye.
     if (!behind) { findings.push({level:'check', rule:'over-media', where:where(el), text:sample(el)}); continue; }
     if (behind.covered) continue;
