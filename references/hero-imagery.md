@@ -51,6 +51,12 @@ Images 19 to 21 in the [screen reference collection](screen-reference-collection
 
 ## Put it in the page
 
+A blind reviewer compared the first image-led test builds with board images 19 and 20. These three fixes separated "belongs in the grid" from "borderline":
+
+- **Fill the calm zone with type.** A modest headline over a strong photograph read as timid, and the empty dark third as dead space. Set the headline two to three times a default page title, in a display face with character, until it owns the zone the image left for it.
+- **Give the first screen to the image and one statement.** The headline or the single reading shares the screen with the picture and one action. Lists, timelines and secondary cards start below the fold or only peek at the bottom edge.
+- **Join photo and interface with a clean edge.** A deliberate panel or a hard crop works. A muddy gradient from the photograph into a flat background color does not.
+
 - Export WebP or AVIF at 1× and 2×. Serve the desktop and phone crops through `<picture>` and set `object-position` to protect the subject.
 - Preload the hero. Set `width` and `height` so nothing shifts. Show a dominant-color background while it loads.
 - Write alt text that says what matters in the image, not "hero image".
