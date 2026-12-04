@@ -25,6 +25,7 @@ Grade from the running output and its screenshots at 1440 × 900 and 390 × 844,
 6. The scenario passes at both sizes and with reduced motion, and the sweep reports no failure.
 7. Keyboard alone reaches and operates the main action with a visible focus ring.
 8. A later state, after the first action, is designed with the same care as the opening.
+9. The main picture is a photograph, render or painting made for the brief, or real product content, never a code-drawn stand-in for a subject. A generated image shows no tells at full size.
 
 ## Items for particular briefs
 
