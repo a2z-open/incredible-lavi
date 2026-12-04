@@ -12,7 +12,13 @@ Use supplied photography when the brand has it. Generate when it does not. Skip 
 
 If no generator is available or it fails (for example, the workspace is out of credits), stop and tell the user. Ask for photographs, or for approval to use licensed stock. A labeled gray placeholder can hold the space while you wait. Never ship a code-drawn object, a flat vector stand-in or a decorative canvas as the main picture.
 
-**Not yet verified.** When this guide was written, the generator was unavailable because the workspace had no credits. Three steps have not been run: transparent backgrounds, the exact aspect ratios, and edits with an attached image. Test each on the first real brief, and correct this guide with what actually works.
+**What the generator does (checked December 2026 with `codex-image`):**
+
+- **Sizes.** Asking for 3:2 returned 1536 × 1024, and 2:3 returned 1024 × 1536. Ask for 3:2, 2:3 or 1:1, and crop to 16:9 or 9:16 in the page.
+- **Transparency.** Asking it to "edit the attached image: isolate only the [object] … on a fully transparent background" gave clean RGBA cut-outs. Confirm the alpha channel before using one.
+- **Consistency.** Attach the chosen master image with `-i` and begin with "Using the attached photograph as the reference for the same [objects, setting] …". The objects stayed identical across new framings, a phone crop and the cut-outs.
+- **Speed.** Each image took one to three minutes. Several runs can go in parallel in the background.
+- **Credits.** If the account runs out, every call fails with "out of credits". Tell the user and wait; do not draw the subject in code instead.
 
 ## Write the prompt like a shot list
 
@@ -49,7 +55,7 @@ Images 19 to 21 in the [screen reference collection](screen-reference-collection
 - Preload the hero. Set `width` and `height` so nothing shifts. Show a dominant-color background while it loads.
 - Write alt text that says what matters in the image, not "hero image".
 - Read the type over the image by eye at the busiest crop; the sweep lists these spots as `over-media`. Add a scrim only behind the type zone, and only when the reserved zone was not calm enough.
-- For subject-in-front-of-type, ask the generator for a transparent background and confirm the PNG really has an alpha channel. If it does not, generate the subject on a flat plain background and ask the generator to edit the attached image and remove that background, or mask it in an image editor. Check the edge against both the type and the backdrop at 2×.
+- For subject-in-front-of-type, make the subject a transparent cut-out by editing the attached master image, as described above, and confirm the alpha channel. Check the edge against both the type and the backdrop at 2×.
 
 ## Inspect for tells at full size
 
