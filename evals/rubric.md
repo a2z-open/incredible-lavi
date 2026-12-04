@@ -19,7 +19,7 @@ Grade from the running output and its screenshots at 1440 × 900 and 390 × 844,
 
 1. The subject is identifiable with the title covered, at both sizes.
 2. The main action from the brief is visible on the first screen at both sizes.
-3. The opening is not the oversized title, small category line, sentence and arrow button composition.
+3. The opening is not the oversized title, small category line, sentence and arrow button composition carrying an empty, generic or code-drawn picture. A large headline filling the calm zone of an art-directed image passes.
 4. None of the [defaults to refuse](../references/defaults-to-refuse.md) appears without a reason in the brief.
 5. Every fact from the brief that a visitor needs is present and correct, and nothing is invented.
 6. The scenario passes at both sizes and with reduced motion, and the sweep reports no failure.

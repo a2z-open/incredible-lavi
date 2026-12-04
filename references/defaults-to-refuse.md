@@ -19,7 +19,7 @@ A supplied brand, a requested period, an approved identity or a reference the us
 | Drawn stand-ins | The main picture drawn in code: a CSS or SVG product, a canvas star field, particles or blobs where a subject should be, flat vector people and places, gray boxes where an app would show photos. The owner calls this AI slop. | Make the picture with [Make the picture first](hero-imagery.md): a generated or supplied photograph, render or painting. Code-drawn graphics suit data, diagrams and interface parts, not the hero. |
 | Theme by category | Dark because it is a developer tool, beige because it is wellness, blue because it is finance. | Write one sentence about the physical scene: who, where, what light. Choose the theme from that sentence. |
 
-The owner's rejected cinematic opening belongs on the same list: an oversized title, a small category line, an explanatory sentence and a rounded button with a diagonal arrow. Rebuild around the action, as [the skill describes](../SKILL.md#choose-a-visual-direction).
+The owner's rejected cinematic opening belongs on the same list: an oversized title, a small category line, an explanatory sentence and a rounded button with a diagonal arrow, with the type carrying an empty, generic or code-drawn picture. A large headline in the calm zone of an art-directed image is a different thing and is welcome. Rebuild the rejected version around the action or a better image, as [the skill describes](../SKILL.md#choose-a-visual-direction).
 
 ## Display faces you reach for without looking
 
