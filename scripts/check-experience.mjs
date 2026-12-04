@@ -16,7 +16,7 @@ const string = (value) => typeof value === 'string' && value.trim().length > 0;
 
 function validate(scenario) {
   if (!Array.isArray(scenario?.steps) || !scenario.steps.length) throw Error('Scenario needs at least one step.');
-  const fields = new Set(['name', 'scroll', 'hover', 'click', 'focus', 'press', 'reload', 'expect']);
+  const fields = new Set(['name', 'scroll', 'hover', 'click', 'focus', 'press', 'reload', 'wait', 'expect']);
   for (const [index, step] of scenario.steps.entries()) {
     const issue = (why) => { throw Error('Step ' + (index + 1) + ': ' + why); };
     if (!object(step) || !string(step.name)) issue('give the step a name.');
@@ -25,6 +25,7 @@ function validate(scenario) {
     for (const key of ['hover', 'click', 'press', 'focus']) if (key in step && !string(step[key])) issue(key + ' must be a nonempty string.');
     if ('focus' in step && !step.press) issue('focus requires press.');
     if ('reload' in step && step.reload !== true) issue('reload must be true.');
+    if ('wait' in step && !(Number.isInteger(step.wait) && step.wait >= 0 && step.wait <= 10000)) issue('wait must be whole milliseconds from 0 to 10000.');
     if ('expect' in step) {
       const e = step.expect;
       if (!object(e) || !string(e.selector)) issue('expect needs a CSS selector.');
@@ -190,6 +191,7 @@ async function act(page, step, timeout, phone, item) {
   }
   if (step.press) await page.keyboard.press(step.press);
   if (step.reload) await page.reload({ waitUntil:'load' });
+  if (step.wait) await page.waitForTimeout(step.wait);
   if (step.expect) await assertOutcome(page, step.expect, timeout, item);
   await paint(page);
 }

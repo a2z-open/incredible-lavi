@@ -6,7 +6,7 @@ The evidence comes from what the owner sent and what curated galleries featured 
 
 ## Name the piece in one line
 
-Before choosing colors or type, write a signature line: **name — subject — mechanic.** For example, "Tidemark — a ferry ticket you tear along its perforation to board", "Kiln — a glaze that shifts from raw to fired as you scroll through the firing", "Ledger — a balance that stacks as coins when you save". Put it at the top of the [direction statement](planning.md#write-the-shared-plan).
+Before choosing colors or type, write a signature line: **name — subject — mechanic.** For example, "Tidemark — a ferry ticket you tear along its perforation to board", "Kiln — a glaze that shifts from raw to fired as you scroll through the firing", "Ledger — a balance that stacks as coins when you save". These examples show the form only; do not reuse them. Put the line at the top of the [direction statement](planning.md#write-the-shared-plan).
 
 Test the line twice. Swap in another subject: if the mechanic still fits, it is decoration, so find one that belongs to this subject's material, process or use. Remove the mechanic: the page should still name and show the subject clearly. Both tests must pass before building.
 
@@ -16,7 +16,7 @@ Choose one lead move and at most two supporting ones. Each must come from the su
 
 | Move | What it looks like | Use it when | Keep it honest |
 | --- | --- | --- | --- |
-| Object stage | One rendered or photographed object with real material: glass that refracts, glaze lit from inside, brushed chrome. It sits on a quiet stage, and selecting it carries the same object into a product view. | The product has a physical presence worth inspecting. | A still in the same crop for low-end devices and reduced motion. Price, variant and add-to-bag readable beside the object. |
+| Object stage | One rendered or photographed object with real material: glass that refracts, glaze lit from inside, brushed chrome. It sits on a lit stage, and selecting it carries the same object into a product view. | The product has a physical presence worth inspecting. | Without a photograph, render it with real light and surface using the [3D guide](realistic-3d.md); a flat vector drawing reads as a placeholder. Judge the material at final size. Keep a still in the same crop for low-end devices and reduced motion. Price, variant and add-to-bag stay readable beside the object. |
 | Scroll film | Scrolling scrubs a frame sequence or moves a camera through one scene, in named chapters. | A place, process or journey unfolds in order. | A poster frame first. Chapter stills when motion is reduced. A chapter list that jumps directly. A preload budget. |
 | Material cut | The subject's own material makes the transition: paper tears, slats split an image into lines, ink soaks, fog lifts, a print burns off. | The material is the brand's own, such as a paper studio, a lodge built from slats or a print shop. | Never borrow a material the subject lacks. The cut lasts under a second unless it is the story. |
 | Type in the scene | The subject crosses giant letters, a title is masked by the scene, a dot-matrix or pixel numeral, a grotesk line with one italic serif word. | The words are short and the subject has a strong silhouette. | Real text in the page. Check readability by eye where it overlaps imagery (the sweep lists these spots). At most one italic accent per screen. |
