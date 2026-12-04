@@ -16,7 +16,7 @@ If no generator is available or it fails (for example, the workspace is out of c
 
 - **Sizes.** Asking for 3:2 returned 1536 × 1024, and 2:3 returned 1024 × 1536. Ask for 3:2, 2:3 or 1:1, and crop to 16:9 or 9:16 in the page.
 - **Transparency.** Asking it to "edit the attached image: isolate only the [object] … on a fully transparent background" gave clean RGBA cut-outs. Confirm the alpha channel before using one.
-- **Consistency.** Attach the chosen master image with `-i` and begin with "Using the attached photograph as the reference for the same [objects, setting] …". The objects stayed identical across new framings, a phone crop and the cut-outs.
+- **Consistency.** Attach the chosen master image with `-i <file>`, placed after the prompt (before it, the flag swallows the prompt), and begin with "Using the attached photograph as the reference for the same [objects, setting] …". The objects stayed identical across new framings, a phone crop and the cut-outs.
 - **Speed.** Each image took one to three minutes. Several runs can go in parallel in the background.
 - **Credits.** If the account runs out, every call fails with "out of credits". Tell the user and wait; do not draw the subject in code instead.
 
