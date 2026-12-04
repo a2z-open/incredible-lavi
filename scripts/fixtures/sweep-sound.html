@@ -27,7 +27,7 @@
   <div class="hero"><p>Text over an image is left to the reviewer.</p></div>
   <div class="stage"><canvas id="film" width="40" height="20"></canvas><p>White caption over a dark canvas that ignores the pointer.</p></div>
   <div class="stage"><img alt="" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='10'%3E%3Crect width='10' height='10' fill='%23111'/%3E%3C/svg%3E"><p class="through">White caption that also ignores the pointer, over a dark image.</p></div>
-  <div class="stage"><canvas id="night" width="40" height="20" style="pointer-events: auto"></canvas><p id="under">Caption under a see-through button that covers the whole card.</p><p class="mark" id="deco" aria-hidden="true">23:18</p><button class="cover" type="button" aria-label="Open the night"></button></div>
+  <div class="stage"><canvas id="night" width="40" height="20" style="pointer-events: auto"></canvas><p id="under">Caption under a see-through button that covers the whole card.</p><p class="mark" id="deco" aria-hidden="true">23:18</p><p aria-hidden="true" style="opacity: 0">00</p><button class="cover" type="button" aria-label="Open the night"></button></div>
   <script>for (const id of ['film', 'night']) { const c = document.getElementById(id).getContext('2d'); c.fillStyle = '#101418'; c.fillRect(0, 0, 40, 20); }</script>
 </main>
 </body>

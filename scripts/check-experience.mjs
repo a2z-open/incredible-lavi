@@ -294,14 +294,14 @@ function inspectViewport() {
     const size = Number.parseFloat(style.fontSize);
     if (!(size > 0)) continue;
     const o = opacity(el);
-    if (o < 0.05) { candidates.push(el); continue; }
-    seen.add(el);
     const px = Math.min(Math.max(rect.left + Math.min(rect.width / 2, 12), 0), vw - 1), py = Math.min(Math.max(rect.top + rect.height / 2, 0), vh - 1);
-    // Text hidden from assistive tech is still read by eye; only imagery behind it needs a look.
+    // Text hidden from assistive tech is still read by eye once it shows; only imagery behind it needs a look.
     if (el.closest('[aria-hidden="true"]')) {
-      if (!backdrop(el, px, py)) findings.push({level:'check', rule:'over-media', where:where(el), text:sample(el)});
+      if (o >= 0.05) { seen.add(el); if (!backdrop(el, px, py)) findings.push({level:'check', rule:'over-media', where:where(el), text:sample(el)}); }
       continue;
     }
+    if (o < 0.05) { candidates.push(el); continue; }
+    seen.add(el);
     // Running text only; short labels and readouts are left to the reviewer.
     if (size < 12 && el.textContent.trim().length >= 40) findings.push({level:'warn', rule:'tiny-text', where:where(el), text:sample(el), fontPx:size});
     const next = el.nextElementSibling;
