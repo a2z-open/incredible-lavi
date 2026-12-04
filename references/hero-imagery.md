@@ -24,10 +24,10 @@ If no generator is available or it fails (for example, the workspace is out of c
 
 Name each part, in this order:
 
-1. **Subject and moment.** The exact thing happening, ideally the signature mechanic caught mid-action: "a mug dipped rim-first into iron-blue glaze, strands still falling".
+1. **Subject and moment.** The exact thing happening, ideally the signature mechanic caught mid-action: "a cyclist's front wheel slicing through a puddle, spray caught mid-air".
 2. **Camera.** Lens, angle and distance: "50 mm at eye level", "overhead flat-lay", "telephoto from across the valley".
 3. **Light.** Source, direction and time of day: "north-window daylight from the left", "low golden sun behind the ridge", "a single hard spotlight".
-4. **Material.** The surface detail the visitor should almost feel: glaze pooling, skin with pores and clay on the knuckles, brushed steel, wet stone.
+4. **Material.** The surface detail the visitor should almost feel: oil on a chain, skin with pores and chalk on the knuckles, brushed steel, wet stone.
 5. **Palette.** Colors taken from the subject. Name what to avoid: "not oversaturated", "no teal-and-orange grade".
 6. **Composition with a type zone.** Say where the headline will sit and what is behind it: "the left third is calm, out-of-focus warm-grey wall for white type".
 7. **Aspect ratio for each crop.** 16:9 or 3:2 for desktop, 4:5 or 9:16 for phone. Generate the phone version separately when its crop would lose the subject.
