@@ -39,6 +39,31 @@ Inspect across the experience early enough to change core choices. Compare ordin
 
 Treat an unresolved material outcome as open even when a nearby case passes. Order concrete defects by user impact, repair the important ones, and rerun the failing path and any path that depends on it. Repeat if another material gap remains. If evidence is unavailable for a specific claim, state the limitation alongside the result. Keep minor polish proportional to its effect.
 
+## Judge before reading the tools
+
+Form the design judgment from the render before opening any automated report. Detector output anchors attention on what it can measure. Start with one question: could an unrelated product use this screen unchanged? Then look for the [defaults](defaults-to-refuse.md) the plan meant to refuse, and compare the build with its written direction. Only then read the checker, the [sweep](browser-checks.md#sweep-the-whole-page) and other scores, and add their findings to the same list.
+
+Let motion settle before taking a screenshot as evidence. Wait for entrances to finish and for media to load, then check that each frame shows what its name claims. Recapture a blank, mid-transition or mislabeled frame before judging it.
+
+Give each finding an ID, the state or screenshot where it shows, what it costs the person using it, and the fix.
+
+| Severity | Meaning |
+| --- | --- |
+| P0 | Someone cannot finish the core task, loses data, or cannot read or reach a control. |
+| P1 | Someone can finish but hesitates, errs or loses trust, or the work reads as a generic default. |
+| P2 | A visible flaw in craft that a careful viewer notices. |
+| P3 | Polish. |
+
+Drop personal preference, deliberate choices that are working, and anything the [design memory](planning.md#keep-a-design-memory) already ratified. If you cannot say what a finding costs the user, cut it.
+
+Close each review with one verdict. **Recapture** when the evidence is invalid. **Rebuild** when the composition or flow is wrong at the root. **Fix** when specific findings need repair. **Ship** when no P0 or P1 remains in the reviewed scope. State the scope the verdict covers. “Three fixes verified” is not the same as “no issues remain”.
+
+Plan for up to three fix-and-replay rounds on the same findings. If a P0 or P1 survives the third round, stop polishing around it, report it as open with its evidence, and change the underlying decision or ask the user. Record any accepted exception to a check in the plan, with the reason and who accepted it, so later reviews do not reopen it.
+
+## Critique on request
+
+When someone asks for a critique, review or audit rather than a build, deliver the review as the artifact. Open the real thing at its intended sizes and use it through its normal entry point. Lead with the specificity question and the three findings that matter most. Follow with the ranked list, each finding tied to a screenshot or state, and end with the verdict. Keep the existing design system unless the finding is about the system itself. If the user then asks for fixes, repair the findings in severity order and replay each one. A scored heuristic review is useful when the user wants a number to track. Score only the heuristics that apply, mark the rest not applicable, and for each heuristic below full marks, name the finding that would earn the next point.
+
 ## Compare against a named benchmark
 
 If the user asks to surpass an existing design or skill, write a short unfamiliar brief before either version is built. Give both the same content, target devices, available tools and core action. Select criteria the audience can discriminate, such as whether a reader can identify which ink changed in a print, whether the switch setting predicts the train's route, or whether a corrected booking survives return. If testing skill instructions, use independent runs and keep their output separate from the examples that were used to teach the skill.
@@ -47,4 +72,4 @@ Give a fresh reviewer the normal entry points under neutral labels and an audien
 
 For a market comparison, match each peer to a job it claims to do well. Pin the skill versions, keep initial entries intact and use equivalent source material and runtime conditions. Compare preference separately from independently observed behavior. Record who judged, what they tried and which inputs were emulated. With more than one reviewer, vary the order and preserve disagreements. Retest a revised skill in a fresh build without telling its builder the previous verdict. A polished revision of the same demo and a result on a new brief answer different questions.
 
-Sources — [Anthropic's long-running harness study](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents), [Impeccable Critique](https://github.com/pbakaus/impeccable/blob/main/skill/reference/critique.md).
+Sources — [Anthropic's long-running harness study](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents), [Impeccable Critique](https://github.com/pbakaus/impeccable/blob/main/skill/reference/critique.md), [Interface Design review](https://github.com/Dammyjay93/interface-design/blob/main/.claude/commands/design-review.md), [Emil review-animations](https://github.com/emilkowalski/skills/blob/main/skills/review-animations/SKILL.md).

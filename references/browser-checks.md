@@ -35,7 +35,27 @@ To check an existing project, pick one task someone can finish, start its local 
 
 The selectors and copy above illustrate a fictional workflow. Replace them with unique CSS selectors and the visible words or state of the actual build. Call browser-native controls through their ordinary input. A checkpoint can capture a starting frame with only a name, but a meaningful interaction should have a falsifiable expectation. For a scroll scene, assert a chapter, figure caption, control state, or another property tied to the scene. Review its pixels as well.
 
-Within a step, the checker scrolls to the specified fraction of the document, clicks or taps, focuses the supplied control if present, presses the key, reloads, and then waits for the outcome. Only the supplied operations run. A focused control must accept actual focus. The expected element must be painted and intersect the viewport. If supplied, its visible text must contain the chosen substring, and its named attribute must match the exact string. To check a later section, scroll to it or reach it through its ordinary control first. Assertions keep the camera where the scenario put it. Use separate named steps when two different outcomes must be checked. The visual viewport may legitimately move when a user activates a control. Fixed or inner scroll containers can be exercised with focused native keys or through the project's own browser tests.
+Within a step, the checker scrolls to the specified fraction of the document, hovers the `hover` selector with the pointer, clicks or taps, focuses the supplied control if present, presses the key, reloads, and then waits for the outcome. Only the supplied operations run. A focused control must accept actual focus. The expected element must be painted and intersect the viewport. If supplied, its visible text must contain the chosen substring, and its named attribute must match the exact string. To check a later section, scroll to it or reach it through its ordinary control first. Assertions keep the camera where the scenario put it. Use separate named steps when two different outcomes must be checked. The visual viewport may legitimately move when a user activates a control. Fixed or inner scroll containers can be exercised with focused native keys or through the project's own browser tests.
+
+## Sweep the whole page
+
+Add `--sweep` to inspect the whole page after a pass completes its steps. The checker scrolls from top to bottom like a visitor, waits for each stop to settle, and inspects the text and surfaces in view.
+
+| Finding | Level | What it means |
+| --- | --- | --- |
+| `contrast` | fail | Text measured against a solid background falls below 4.5:1, or 3:1 for large text. Text over images, gradients or media is not measured. Check it in the screenshots at the busiest frame. |
+| `narrow-overflow` | fail | On the phone pass, a fresh load at 320 CSS px scrolls sideways. |
+| `invisible-text` | warn | Text stays transparent after scrolling to it and waiting, often a reveal that never ran. |
+| `tight-tracking` | warn | A heading is tracked tighter than −0.04 em. |
+| `eyebrow` | warn | A short tracked uppercase label sits directly above a heading. |
+| `gradient-text` | warn | Text is filled with a gradient. |
+| `side-stripe` | warn | A rounded box has a thick border on one side only. |
+| `long-measure` | warn | A paragraph runs past about 90 characters per line. |
+| `tiny-text` | warn | A sentence of running text is set below 12 px. |
+
+A failing finding fails the pass. Warnings point at [defaults](defaults-to-refuse.md) and [floor](craft-floor.md) items worth a look. A brief, brand or recorded exception can justify any of them. Findings appear in `report.json` under each run's `sweep`, and the first ten print to the console. Judge the screenshots before reading this list, as the [review guide](detail.md#judge-before-reading-the-tools) describes.
+
+To confirm the sweep works in a new setup, run `node "$LAVI/scripts/test-sweep.mjs"` with the same `--browser` option you pass to the checker. It checks a page with known flaws and a clean page.
 
 ## Read the evidence
 

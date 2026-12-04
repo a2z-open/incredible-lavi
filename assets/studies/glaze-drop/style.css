@@ -308,7 +308,8 @@ footer {
   font-size: 14px;
 }
 #drop {
-  background: var(--clay);
+  /* A deeper clay keeps white button text above 4.5:1. */
+  background: #c74b28;
   border: 1px solid #9d3921;
   color: white;
   border-radius: 8px;
@@ -351,7 +352,7 @@ footer {
   color: var(--paper);
 }
 .seal {
-  color: #6a787d;
+  color: #5f6d72;
   font-size: 10px;
 }
 @media (max-width: 1300px) {
@@ -477,5 +478,11 @@ footer {
 @media (prefers-reduced-motion: reduce) {
   .placed {
     animation: none;
+  }
+}
+/* The decorative tile pair would push past a 320 px column. */
+@media (max-width: 340px) {
+  .sample {
+    display: none;
   }
 }

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sweep fixture with known flaws</title>
+<style>
+  body { margin: 0; font: 16px/1.5 system-ui, sans-serif; color: #111; background: #fff; }
+  main { padding: 24px; }
+  .faint { color: #a3a3a3; }
+  .shine { background: linear-gradient(90deg, #7c3aed, #06b6d4); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .card { border-left: 4px solid #7c3aed; border-radius: 12px; padding: 16px; width: 240px; background: #f6f6f6; }
+  .fine { font-size: 10px; }
+  .reveal { opacity: 0; }
+  .wide { width: 360px; height: 20px; background: #ddd; }
+  h1 { letter-spacing: -0.07em; font-size: 48px; }
+  .long { max-width: none; }
+  .kicker { text-transform: uppercase; letter-spacing: 0.14em; font-size: 12px; margin: 0; }
+</style>
+</head>
+<body>
+<main>
+  <p class="kicker" id="kicker">New for spring</p>
+  <h1 id="title">Crushed headline</h1>
+  <p class="faint" id="faint">This sentence is light gray on white and falls below the contrast minimum.</p>
+  <h2 class="shine" id="shine">Gradient headline</h2>
+  <div class="card" id="card">A card with a stripe down one side.</div>
+  <p class="fine" id="fine">Tiny legal text that runs on as a full sentence nobody can read comfortably.</p>
+  <p class="reveal" id="reveal">This paragraph waits for a reveal script that never runs.</p>
+  <div class="wide" aria-hidden="true"></div>
+  <p class="long" id="long">This paragraph runs the full width of a desktop window without a measure, so each line holds far more characters than a reader can follow comfortably from one edge to the other and back again without losing their place in the text, which is exactly what the measure check should notice.</p>
+</main>
+</body>
+</html>
