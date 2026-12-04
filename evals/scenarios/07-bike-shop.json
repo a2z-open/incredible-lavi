@@ -1,0 +1,3 @@
+{"steps":[
+  {"name":"Booking action on arrival","expect":{"selector":"[data-eval=book]"}}
+]}
