@@ -1,6 +1,6 @@
 # Working studies
 
-These working studies expose the decisions that determine how each experience feels. Kīlauea is a new edit of credited U.S. Geological Survey field footage. Each browser study runs from its own `index.html` and ships with a repeatable scenario. Margin runs as a native macOS app. Operate the relevant study's central control at its intended size, then inspect the part of the source that answers the current brief. Use the existing project's stack, art direction and interaction conventions.
+These working studies expose the decisions that determine how each experience feels. Kīlauea is a new edit of credited U.S. Geological Survey field footage. Each browser study runs from its own `index.html` and ships with a repeatable scenario. Margin runs as a native macOS app. Operate the relevant study's central control at its intended size, then inspect the part of the source that answers the current brief. Use the existing project's stack, art direction and interaction conventions. Glaze Drop, Margin, Orchard Table, Paper Sky, Proofroom and Switchyard draw every picture in code. Study them for mechanics, states and timing only, not as a visual bar. For pictures, follow [Make the picture first](hero-imagery.md).
 
 | Study | What to examine | A useful adaptation |
 | --- | --- | --- |

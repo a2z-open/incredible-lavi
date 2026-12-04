@@ -21,10 +21,11 @@ Do not use these briefs, their outputs or their scores as teaching examples in t
 ## Grading, in this order
 
 1. **Blind preference.** A grader who has not seen the briefs' arms opens each output under a neutral label, in a random order, at 1440 × 900 and 390 × 844. For each brief, compare outputs in pairs and answer the brief's own question in [rubric.md](rubric.md), then pick the version they would rather use or ship. Record the reason and any tie. Collect this before anyone looks at automated results.
-2. **Task checks.** Run the brief's scenario with the [experience checker](../scripts/check-experience.mjs): `node scripts/check-experience.mjs OUTPUT/index.html evals/scenarios/NN-name.json --sweep --reduced --out RESULTS/NN-arm-run`. A pass means the task works with ordinary controls at both sizes and with reduced motion, and the sweep found no contrast or narrow-layout failure. Each expectation also requires the result to be on screen after the action, so a price or confirmation that changes out of view fails by design.
-3. **Rubric checks.** Score the yes-or-no items in [rubric.md](rubric.md) from the screenshots and the running build.
-4. **Convergence.** For each arm, list every run's display face, background color family and opening composition. Count repeats across briefs. A skill that makes every brief look alike fails here even when each output looks good alone.
-5. **Critique accuracy.** For the critique brief, compare the findings with the key in `keys/`. Count seeded problems found, problems missed and claims that are wrong.
+2. **Belongs in the grid.** Put each opening screenshot beside the owner's board images 19 and 20, which stay on the owner's installation. Ask a fresh reviewer, given no rationale, one question: does this belong in that grid? The builder and whoever wrote the skill do not grade this. In December 2026 the author passed two builds that the owner then rejected as AI slop.
+3. **Task checks.** Run the brief's scenario with the [experience checker](../scripts/check-experience.mjs): `node scripts/check-experience.mjs OUTPUT/index.html evals/scenarios/NN-name.json --sweep --reduced --out RESULTS/NN-arm-run`. A pass means the task works with ordinary controls at both sizes and with reduced motion, and the sweep found no contrast or narrow-layout failure. Each expectation also requires the result to be on screen after the action, so a price or confirmation that changes out of view fails by design.
+4. **Rubric checks.** Score the yes-or-no items in [rubric.md](rubric.md) from the screenshots and the running build.
+5. **Convergence.** For each arm, list every run's display face, background color family and opening composition. Count repeats across briefs. A skill that makes every brief look alike fails here even when each output looks good alone.
+6. **Critique accuracy.** For the critique brief, compare the findings with the key in `keys/`. Count seeded problems found, problems missed and claims that are wrong.
 
 ## Reporting
 

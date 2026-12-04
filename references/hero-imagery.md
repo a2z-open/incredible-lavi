@@ -12,6 +12,8 @@ Use supplied photography when the brand has it. Generate when it does not. Skip 
 
 If no generator is available or it fails (for example, the workspace is out of credits), stop and tell the user. Ask for photographs, or for approval to use licensed stock. A labeled gray placeholder can hold the space while you wait. Never ship a code-drawn object, a flat vector stand-in or a decorative canvas as the main picture.
 
+**Not yet verified.** When this guide was written, the generator was unavailable because the workspace had no credits. Three steps have not been run: transparent backgrounds, the exact aspect ratios, and edits with an attached image. Test each on the first real brief, and correct this guide with what actually works.
+
 ## Write the prompt like a shot list
 
 Name each part, in this order:
@@ -47,7 +49,7 @@ Images 19 to 21 in the [screen reference collection](screen-reference-collection
 - Preload the hero. Set `width` and `height` so nothing shifts. Show a dominant-color background while it loads.
 - Write alt text that says what matters in the image, not "hero image".
 - Read the type over the image by eye at the busiest crop; the sweep lists these spots as `over-media`. Add a scrim only behind the type zone, and only when the reserved zone was not calm enough.
-- For subject-in-front-of-type, generate the subject with a transparent background, or on a plain background you can mask. Check the edge against both the type and the backdrop at 2×.
+- For subject-in-front-of-type, ask the generator for a transparent background and confirm the PNG really has an alpha channel. If it does not, generate the subject on a flat plain background and ask the generator to edit the attached image and remove that background, or mask it in an image editor. Check the edge against both the type and the backdrop at 2×.
 
 ## Inspect for tells at full size
 
