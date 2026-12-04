@@ -7,7 +7,7 @@ These files test whether a version of the skill produces better work than anothe
 Use three arms on the same briefs:
 
 - **None.** The host with no design skill installed.
-- **Baseline.** A pinned earlier version of the skill. The commit before the November 2026 upgrade, `6e7111c`, is the first baseline.
+- **Baseline.** A pinned earlier version of the skill. The commit before the December 2026 upgrade, `6e7111c`, is the first baseline.
 - **Candidate.** The version under test.
 
 Give every arm the same model, effort setting, tools, time limit and brief text, including the shared harness note at the end of each brief. Run each brief at least three times per arm in a fresh session with an empty project folder. Record the model, host, skill commit, start and end time and token use for every run.
