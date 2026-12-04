@@ -1,5 +1,5 @@
 {"steps":[
-  {"name":"Choose Moss","click":"[data-eval=color-Moss]"},
-  {"name":"Choose 1.2 L","click":"[data-eval=size-1.2]","expect":{"selector":"[data-eval=price]","text":"84"}},
-  {"name":"Add to bag","click":"[data-eval=add]","expect":{"selector":"[data-eval=bag-count]","text":"1"}}
+  {"name":"Choose Moss","click":"[data-eval='color-Moss']"},
+  {"name":"Choose 1.2 L","click":"[data-eval='size-1.2']","expect":{"selector":"[data-eval='price']","text":"84"}},
+  {"name":"Add to bag","click":"[data-eval='add']","expect":{"selector":"[data-eval='bag-count']","text":"1"}}
 ]}

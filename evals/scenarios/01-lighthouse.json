@@ -1,4 +1,4 @@
 {"steps":[
-  {"name":"Opening shows how to plan a visit","expect":{"selector":"[data-eval=plan-visit]"}},
-  {"name":"Planning reveals the last ferry back","click":"[data-eval=plan-visit]","expect":{"selector":"[data-eval=last-return]","text":"16:30"}}
+  {"name":"Opening shows how to plan a visit","expect":{"selector":"[data-eval='plan-visit']"}},
+  {"name":"Planning reveals the last ferry back","click":"[data-eval='plan-visit']","expect":{"selector":"[data-eval='last-return']","text":"16:30"}}
 ]}

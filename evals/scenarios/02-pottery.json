@@ -1,5 +1,5 @@
 {"steps":[
-  {"name":"Choose Thursday 20:00","click":"[data-eval=slot-thu-2000]"},
-  {"name":"Book it","click":"[data-eval=confirm]","expect":{"selector":"[data-eval=receipt]","text":"20:00"}},
-  {"name":"Booking survives reload","reload":true,"expect":{"selector":"[data-eval=receipt]","text":"20:00"}}
+  {"name":"Choose Thursday 20:00","click":"[data-eval='slot-thu-2000']"},
+  {"name":"Book it","click":"[data-eval='confirm']","expect":{"selector":"[data-eval='receipt']","text":"20:00"}},
+  {"name":"Booking survives reload","reload":true,"expect":{"selector":"[data-eval='receipt']","text":"20:00"}}
 ]}

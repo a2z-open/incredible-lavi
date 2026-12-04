@@ -1,4 +1,4 @@
 {"steps":[
-  {"name":"Family price on arrival","expect":{"selector":"[data-eval=family-price]","text":"4"}},
-  {"name":"Trial action on arrival","expect":{"selector":"[data-eval=start-trial]"}}
+  {"name":"Family price on arrival","expect":{"selector":"[data-eval='family-price']","text":"4"}},
+  {"name":"Trial action on arrival","expect":{"selector":"[data-eval='start-trial']"}}
 ]}

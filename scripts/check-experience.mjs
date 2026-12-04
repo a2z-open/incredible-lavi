@@ -240,20 +240,26 @@ function inspectViewport() {
     const style = getComputedStyle(el);
     return style.backgroundImage !== 'none' || ['img', 'video', 'canvas', 'picture', 'iframe', 'svg', 'object', 'embed'].includes(el.localName);
   };
+  // Media and background images in view. Hit testing skips elements with
+  // pointer-events: none, which is common for background video and canvas.
+  const media = [];
+  for (const n of document.body.querySelectorAll('*')) {
+    if (!complex(n)) continue;
+    const r = n.getBoundingClientRect();
+    if (inView(r) && n.checkVisibility({opacityProperty:true, visibilityProperty:true})) media.push({n, r});
+  }
   // Returns the solid color behind a point, or null when an image, gradient or
   // media element sits underneath and contrast cannot be measured from styles.
   const backdrop = (el, x, y) => {
     const stack = document.elementsFromPoint(x, y);
+    // Media the hit test skipped could be anywhere underneath, so do not guess.
+    if (media.some(({n, r}) => !stack.includes(n) && !el.contains(n) && x >= r.left && x <= r.right && y >= r.top && y <= r.bottom)) return null;
     const at = stack.indexOf(el);
-    let below;
-    if (at === -1) {
-      below = [];
-      for (let n = el; n && n.nodeType === 1; n = n.parentElement) below.push(n);
-    } else {
-      // Something unrelated painted above the text at this point covers it.
-      if (stack.slice(0, at).some(n => !el.contains(n))) return {covered:true};
-      below = stack.slice(at);
-    }
+    // Text that cannot be hit-tested may sit over layers the stack does not report.
+    if (at === -1) return null;
+    // Something unrelated painted above the text at this point covers it.
+    if (stack.slice(0, at).some(n => !el.contains(n))) return {covered:true};
+    const below = stack.slice(at);
     const layers = [];
     let alpha = 0;
     for (const n of below) {
