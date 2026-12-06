@@ -10,6 +10,15 @@ In the plan, define the player's goal, signature action, and feedback. Before a 
 
 For a realistic 3D game, use the [realistic 3D guide](realistic-3d.md) to choose an asset pipeline and prove close-up quality in the playable scene. Apply the same care to ordinary traversal and repeat play.
 
+## Art-direct the world before polishing it
+
+Generated games show the same tells as generated pages: flat shapes and gradients standing in for a world, characters built from circles, a HUD of default rounded boxes. Once the representative scene plays, give it a look the way [Make the picture first](hero-imagery.md) does for a site.
+
+- Generate key art and a [design image](hero-imagery.md#design-each-key-screen-as-one-image-first) of an ordinary moment of play at the target aspect, with the HUD in place. Take the world, light, palette and HUD style from the one you choose.
+- Make backdrops as plates from that image, and characters, props and pickups as transparent cut-outs, one per image, at the angle the camera sees them. Check every silhouette at its in-game size against the busiest background.
+- Draw in code only what moves or changes every frame: trails, particles, hit flashes, meters, timers and live HUD values. Keep them crisp and in the chosen palette.
+- Animate a cut-out with transforms, squash and timing. Before using extra poses generated from the same reference, check that they match.
+
 ## Translate the benchmark into play
 
 Study representative gameplay and developer material for the requested genre. Write down what the player sees and does during an ordinary encounter. Use observations to pick transferable qualities such as time to first engagement, range changes, contrast near targets, how cover creates a decision, or how inputs chain into the next action. Keep the setting, map, art, sound, writing, and other game assets original or properly licensed. Use a commercial game as a standard of craft while stating the actual scope you can verify.

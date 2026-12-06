@@ -40,6 +40,20 @@ For an experience with excerpts, use one playback state across all of its contro
 
 Keep normal scrolling, links, focus and selectable text usable through the scene. Render important copy in the document so it can be read during asset loading and in browsers with limited graphics. For reduced motion, offer composed stills, direct state changes or a user-operated control that communicates the same discovery. A slower camera flight can still cause discomfort. [W3C guidance on interaction-triggered animation](https://www.w3.org/WAI/WCAG22/Understanding/animation-from-interactions.html)
 
+## Build the scroll so it cannot stall
+
+- Run one animation loop for the page. Each scene reads its own progress and writes styles directly. Nothing goes through framework state while the page scrolls.
+- Write each scene's choreography as windows of progress at the top of the file, one per beat, and ease inside each window. Never put a CSS transition on a property the loop writes; the two fight and the motion lags.
+- Pin with `position: sticky` and size stages in `svh`, so mobile browser bars do not change their length mid-scroll. An ancestor with `overflow: hidden` or a transform breaks the pin. Stop sideways scrolling with `overflow-x: clip` on `html` and `body` instead.
+- To let the visitor scrub a film, draw an image sequence to a canvas rather than seeking a video. Setting `currentTime` on every tick triggers seeks that lag and drop frames under fast scrolling. Load the poster, then every 32nd frame, then fill in, so a fast scroll always finds a frame nearby. Mind decoded memory: an `ImageBitmap` keeps its pixels, about 5.8 MB at 1600 × 900. Lift the loading screen once a spread of frames has decoded, and stop waiting after a few seconds.
+- Map scroll to film time through a monotone curve with flat stretches, so the film holds still while copy is on screen and travels between holds.
+- Cut a layered scene from one render, with every layer at the same canvas size, so the layers stay registered at every viewport. Place the title between the middle and near layers so the foreground passes in front of it. Move far layers slowly and near layers fast.
+- End a pinned stage with a solid band of the next section's color, so the page continues without a seam.
+- A smooth-scrolling library is optional. If you use one, keep the native scrollbar, keyboard, anchors and find-in-page working, and switch it off under reduced motion.
+- When an effect touches the interface, such as rain hitting a button, light sweeping a panel or glass bending the scene behind it, measure the real controls after layout, font loading and every resize, and attach the effect to that geometry. Labels, focus and hit areas stay in the document above the effect. Drive the subject, the light and the reveal from one clock so nothing ends out of step. Check that end states settle exactly at 30, 60 and 120 fps, and that the controls still work by keyboard with WebGL off.
+
+Adapted from the scroll patterns in [Scrolltide AI Studio](https://github.com/scrolltide/ai-studio-skill) and the [Exuvia interaction skills](https://github.com/MengTo/Skills#exuvia-interaction-skills).
+
 ## Verify the transition itself
 
 Open [Aftertone](../assets/studies/aftertone/index.html) on a phone-sized screen. Compare the attack and fade at the same frequency scale. Start the first second at the listening station, then try the same excerpt from its field note. The visitor is listening to one bell in both places. When the subject is different, decide which observation should survive that change in view.
