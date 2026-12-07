@@ -16,7 +16,7 @@ These are the mechanics every screen meets before its direction gets a chance to
 
 - Choose a spacing base (4 or 8 px) and keep to its multiples. Keep related items close and separate groups generously. Put more space above a heading than below it.
 - Nest radii so corners stay concentric: an inner radius equals the outer radius minus the padding between them.
-- Declare elevation once per surface, with either a border or a shadow. A single soft gray blur reads as a default. Keep three shadow tiers as tokens: small for controls, medium for cards and popovers, large for hero media and dialogs. Build each from a 1 px ring plus layers whose offset and blur double, for example 1, 3, 6, 12 and 24 px, each at about 6 % opacity with a negative spread of half its blur. Give each state one tier. On a colored ground, shade with a darker version of that ground's hue, because black grays the color under it.
+- Separate surfaces with space, tone and hairlines first; most premium pages use few or no shadows. Declare elevation once per surface, with either a border or a shadow. When surfaces need shadows, a single soft gray blur reads as a default. Keep three shadow tiers as tokens: small for controls, medium for cards and popovers, large for hero media and dialogs. Build each from a 1 px ring plus layers whose offset and blur double, for example 1, 3, 6, 12 and 24 px, each at about 6 % opacity with a negative spread of half its blur. Give each state one tier. On a colored ground, shade with a darker version of that ground's hue, because black grays the color under it.
 - In dark interfaces, separate surfaces with small steps in lightness and borders around 6 to 12 percent white.
 
 ## Every state of every control and view
