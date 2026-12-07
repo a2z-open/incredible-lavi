@@ -37,6 +37,38 @@ Repeat an important move under two conditions that should feel different, such a
 
 When play feels wrong, reproduce it before changing it. For example, a floaty jump may come from input delay, acceleration, or excess airtime. Find an observation that distinguishes the causes, tune the responsible behavior, and replay the same segment.
 
+## Land every hit when it arrives
+
+A result that fires on the input instead of on contact is a common reason a generated game feels cheap.
+
+- Write each action down before tuning it: startup, active window, recovery, what cancels it, its cost, the shape of its contact and its cooldown.
+- Resolve each contact once per action and target, in the simulation. The target's reaction, the sound and the effect all start from that event. A projectile or wave lands when it arrives, never on the click. Check any layer that draws objects at their rule position every frame, because it can show a push before the blow lands.
+- On a heavy contact, hold the whole frame on one clock so particles, trails and sound pause together. Start from about 0.05 s for a light hit, 0.1 s for a heavy one and 0.15 s for a finisher. Keep shake small and decaying, and save full-screen flashes for rare finishers.
+- Build an impact from several small events, such as a hot core, debris, low dark dust, a fading mark and the target's recoil, rather than one white disc over the target. Keep the HUD clear of it. Pool effects and make their cleanup safe to run twice.
+- Keep the [flash limit](craft-floor.md#motion): past three flashes in a second, dim the frame instead. Under reduced motion, drop shake and lens effects.
+- To check timing, freeze the game clock and step it in fixed increments, such as 0.05 s, saving a frame at each step, so a busy machine cannot shift the frames. Compare the frame where the blow lands with the frame where the target reacts.
+
+## Design the HUD over moving play
+
+The HUD is on screen for the whole game. Design it on frames of real play, not on a blank canvas or a menu mockup.
+
+- Pick a bright, a dark and a busy frame from the game and tune every cluster over all three.
+- Set the colors of labels, values, icons and disabled states first, on a tinted backing that stays legible with blur turned off. Add a fine edge highlight and the blur last. Draw text at the display's native density, after post-processing.
+- Give each cluster one job and a reserved box measured from the safe-area edge. Keep the aiming area and the reach of the thumbs clear. On a narrow screen, drop secondary text before shrinking what matters.
+- Read every displayed value from one snapshot of the simulation, so two numbers never disagree.
+- A label pinned to something in the world follows it every frame, stays inside the viewport and flips side near an edge.
+- Show what the moment needs and let the rest leave. Keep familiar icons where players expect them. Let players move the HUD, raise its contrast and stop moving backgrounds.
+
+## Give every event its sound
+
+- Map each gameplay event to one cue with a priority, and cap how many voices play at once, so the important sound survives a crowded moment.
+- Unlock audio on the first gesture. Route music, effects and interface sounds through separate buses with their own volumes.
+- Tie a hit sound to the moment of contact. Detect contact between two simulation steps so a dropped frame cannot skip it. Play each cue once per action and cancel it if the action is interrupted.
+- After a mute, a pause or a return to the tab, do not replay the sounds that were missed. Give a sound that repeats often a small pool of slightly different takes.
+- Describe each cue by its event, what makes the sound, its material and the listening distance.
+
+The timing, HUD and sound rules are adapted from the game and combat skills in [MengTo/Skills](https://github.com/MengTo/Skills/tree/main/agent-skills).
+
 ## Give the player a choice they can read and test
 
 Open [Switchyard](../assets/studies/switchyard/index.html). Look at the track before dispatch, change a switch, predict the result, then watch the route. Lose deliberately and retry. On the later board, identify what has changed about the decision. Those are separate tests of teaching, feedback, recovery and depth. Choose equivalents for the requested genre. A rhythm game can change the syncopation of the next phrase, while a platformer can place a safe landing and a costly shortcut within reach of the same movement.
@@ -57,5 +89,6 @@ Play [Glaze Drop](../assets/studies/glaze-drop/index.html) with the sound off. T
 
 - Launch the actual build in a browser or engine player. Play from the normal entry using real controls. Check that input produces feedback, the core challenge responds, each applicable success or failure state is reachable, and replay or restart clears the right state.
 - Check the inputs and display sizes the brief targets. Exercise the awkward case most likely to break play, such as lost focus, a missed input, a corner collision, or restarting twice. Inspect a frame during play and check runtime errors. For performance-sensitive work, check frame pacing or input response in a representative busy scene. Fix the clearest problem and replay the affected path.
+- Add review-only URL parameters or hooks that open late and difficult states directly, such as a boss phase, low health or a full inventory, so they get the same care as the opening. Still play once from the normal entry. When a test guards a fixed bug, restore the bug once and watch the test fail.
 - Use a short repeatable input sequence when helpful. A build or headless test can confirm logic. Assess feel visually in the running game and exercise sound when the environment permits. State which checks ran and how to launch the game.
 - For a high-fidelity FPS, inspect the ordinary spawn, a close cover angle, and a moving encounter including an aim, hit, or reload. Compare them with the chosen qualities of the reference. Fix material blockout substitutes, empty combat lanes, unclear enemy responses, and pacing issues found in the agreed scope. Replay the affected encounter. Confirm objective completion, meaningful decisions, and presentation through separate observations.

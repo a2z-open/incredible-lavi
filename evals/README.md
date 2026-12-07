@@ -9,6 +9,7 @@ Use three arms on the same briefs:
 - **None.** The host with no design skill installed.
 - **Baseline.** A pinned earlier version of the skill. The commit before the December 2026 upgrade, `6e7111c`, is the first baseline.
 - **Candidate.** The version under test.
+- **Competitor**, when a claim against another skill is wanted. Another published design skill, followed as its own instructions say, with the same tools, image generator and constraints. Leave out any part of it the test cannot run fairly, such as downloads from its vendor, and say so in the report.
 
 Give every arm the same model, effort setting, tools, time limit and brief text, including the shared harness note at the end of each brief. Run each brief at least three times per arm in a fresh session with an empty project folder. Record the model, host, skill commit, start and end time and token use for every run.
 
@@ -20,7 +21,7 @@ Do not use these briefs, their outputs or their scores as teaching examples in t
 
 ## Grading, in this order
 
-1. **Blind preference.** A grader who has not seen the briefs' arms opens each output under a neutral label, in a random order, at 1440 × 900 and 390 × 844. For each brief, compare outputs in pairs and answer the brief's own question in [rubric.md](rubric.md), then pick the version they would rather use or ship. Record the reason and any tie. Collect this before anyone looks at automated results.
+1. **Blind preference.** A grader who has not seen the briefs' arms opens each output under a neutral label, in a random order, at 1440 × 900 and 390 × 844. For each brief, compare outputs in pairs and answer the brief's own question in [rubric.md](rubric.md), then pick the version they would rather use or ship. Record the reason and any tie. Collect this before anyone looks at automated results. Use at least two graders who work independently and report each one's ranking. In December 2026 one reviewer moved the same two builds a full grade between sessions.
 2. **Belongs in the grid.** Put each opening screenshot beside the owner's board images 19 and 20, which stay on the owner's installation. Ask a fresh reviewer, given no rationale, one question: does this belong in that grid? The builder and whoever wrote the skill do not grade this. In December 2026 the author passed two builds that the owner then rejected as AI slop.
 3. **Task checks.** Run the brief's scenario with the [experience checker](../scripts/check-experience.mjs): `node scripts/check-experience.mjs OUTPUT/index.html evals/scenarios/NN-name.json --sweep --reduced --out RESULTS/NN-arm-run`. A pass means the task works with ordinary controls at both sizes and with reduced motion, and the sweep found no contrast or narrow-layout failure. Each expectation also requires the result to be on screen after the action, so a price or confirmation that changes out of view fails by design.
 4. **Rubric checks.** Score the yes-or-no items in [rubric.md](rubric.md) from the screenshots and the running build.

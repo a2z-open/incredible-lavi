@@ -83,6 +83,7 @@ Zoom to 100 % before accepting an image. Regenerate, or edit with the attached i
 - Letters or logos inside the picture, and warped geometry such as handles, rails, wheels and window frames.
 - Waxy or plastic skin, identical faces in a crowd, and over-sharpened HDR halos.
 - Generic "epic" light that could belong to any brief, and product details that change between variants.
+- A yellow cast over the whole frame, which designers surveyed in 2026 named as a tell of generated images. Correct it to a neutral white point unless the scene's own light is warm, and match the white point across a set.
 
 ## Stay honest
 

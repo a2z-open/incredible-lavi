@@ -60,6 +60,10 @@ Close each review with one verdict. **Recapture** when the evidence is invalid. 
 
 Plan for up to three fix-and-replay rounds on the same findings. If a P0 or P1 survives the third round, stop polishing around it, report it as open with its evidence, and change the underlying decision or ask the user. Record any accepted exception to a check in the plan, with the reason and who accepted it, so later reviews do not reopen it.
 
+## Score with two judges
+
+When a visual pass has to clear a bar, give two fresh judges the same anonymised captures at the same framing and a scale with written anchors, such as what a 4, a 6 and an 8 look like. They score independently, and the lower score counts. Each names the biggest fault and the one change that would help most. Check each claim on the full-size frame before acting on it. Keep a revision only when it wins or ties a shuffled before-and-after comparison; otherwise revert it. The builder never scores its own work. In December 2026 one reviewer moved the same two builds a full grade between sessions, so one opinion is not a measurement.
+
 ## Critique on request
 
 When someone asks for a critique, review or audit rather than a build, deliver the review as the artifact. Open the real thing at its intended sizes and use it through its normal entry point. Lead with the specificity question and the three findings that matter most. Follow with the ranked list, each finding tied to a screenshot or state, and end with the verdict. Keep the existing design system unless the finding is about the system itself. If the user then asks for fixes, repair the findings in severity order and replay each one. A scored heuristic review is useful when the user wants a number to track. Score only the heuristics that apply, mark the rest not applicable, and for each heuristic below full marks, name the finding that would earn the next point.
