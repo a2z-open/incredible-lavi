@@ -14,7 +14,7 @@ If no generator is available or it fails (for example, the workspace is out of c
 
 **What the generator does (checked December 2026 with `codex-image`):**
 
-- **Sizes.** Asking for 3:2 returned 1536 × 1024, and 2:3 returned 1024 × 1536. Ask for 3:2, 2:3 or 1:1, and crop to 16:9 or 9:16 in the page.
+- **Sizes.** Asking for 3:2 returned 1536 × 1024, and 2:3 returned 1024 × 1536. Ask for 3:2, 2:3 or 1:1, and crop to 16:9 or 9:16 in the page. A 1,536 px image fills a 1440 px desktop only at 1×, so a full-width photograph looks soft on high-density screens. When one must fill the width, upscale it with a dedicated upscaler if the host has one and inspect the result at full size for invented detail; otherwise say at handover that it ships at 1×.
 - **Transparency.** Asking it to "edit the attached image: isolate only the [object] … on a fully transparent background" gave RGBA cut-outs with clean edges. Their alpha peaked at 251 to 254, never fully opaque, and left a faint haze around the object, so set alpha below about 20 to zero and above about 238 to full before use. Ask for one object per image: on a sheet of several, each crop picked up pieces of its neighbours.
 - **Consistency.** Attach the chosen master image with `-i <file>`, placed after the prompt (before it, the flag swallows the prompt), and begin with "Using the attached photograph as the reference for the same [objects, setting] …". The objects stayed identical across new framings, a phone crop and the cut-outs.
 - **Speed.** Each image took one to three minutes. Several runs can go in parallel in the background.
@@ -69,7 +69,7 @@ A blind reviewer compared the first image-led test builds with board images 19 a
 
 Then prepare the files and check the result:
 
-- Export WebP or AVIF at 1× and 2×. Serve the desktop and phone crops through `<picture>` and set `object-position` to protect the subject.
+- Export WebP or AVIF at 1× and, where the source allows, 2×. Serve the desktop and phone crops through `<picture>` and set `object-position` to protect the subject.
 - Preload the hero. Set `width` and `height` so nothing shifts. Show a dominant-color background while it loads.
 - Write alt text that says what matters in the image, not "hero image".
 - Read the type over the image by eye at the busiest crop; the sweep lists these spots as `over-media`. Add a scrim only behind the type zone, and only when the reserved zone was not calm enough.
